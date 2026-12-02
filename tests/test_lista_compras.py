@@ -68,6 +68,7 @@ class ListaComprasTest(unittest.TestCase):
 
     def test_subir_foto_tiene_foco_visible_en_teclado(self):
         p = self.page
+        p.goto(support.HTTP_APP)
         p.locator('[data-add="yerba-canarias-1-kg"]').click()
         p.locator('[data-qty]').focus()
         p.keyboard.press('Tab')

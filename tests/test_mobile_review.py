@@ -6,6 +6,29 @@ import tests.test_lista_compras as base
 class MobileReviewTest(unittest.TestCase):
     setUp = base.ListaComprasTest.setUp
     tearDown = base.ListaComprasTest.tearDown
+    def test_punto_de_marca_pegado_a_la_palabra(self):
+        p = self.page
+        gap = p.locator('.brand').evaluate("""brand => {
+            const text = [...brand.childNodes].find(n => n.nodeType === Node.TEXT_NODE && n.textContent.includes('la lista'));
+            const range = document.createRange(); range.selectNodeContents(text);
+            return brand.lastElementChild.getBoundingClientRect().left - range.getBoundingClientRect().right;
+        }""")
+        self.assertLessEqual(gap, 2)
+
+    def test_movimiento_reducido_omite_animacion_de_agregar(self):
+        p = self.page
+        p.emulate_media(reduced_motion='reduce')
+        p.evaluate("() => { window.__animations = 0; document.querySelector('[data-add=\"yerba-canarias-1-kg\"]').animate = function(){ window.__animations++ }; }")
+        self.assertEqual(p.evaluate('window.__animations'), 0)
+        p.locator('[data-add="yerba-canarias-1-kg"]').evaluate('el => el.click()')
+        self.assertEqual(p.evaluate('window.__animations'), 0)
+
+    def test_rotulos_del_resumen_tienen_lectura_comoda(self):
+        p = self.page
+        p.locator('[data-add="yerba-canarias-1-kg"]').click()
+        size = p.locator('.summary-bottom').evaluate('el => parseFloat(getComputedStyle(el).fontSize)')
+        self.assertGreaterEqual(size, 12)
+
     def test_quitar_da_deshacer_con_foto_cantidad_y_foco(self):
         p = self.page
         p.goto(base.support.HTTP_APP)
