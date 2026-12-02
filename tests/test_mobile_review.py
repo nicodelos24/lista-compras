@@ -6,6 +6,15 @@ import tests.test_lista_compras as base
 class MobileReviewTest(unittest.TestCase):
     setUp = base.ListaComprasTest.setUp
     tearDown = base.ListaComprasTest.tearDown
+    def test_vacio_ofrece_explorar_y_oculta_resumen_redundante(self):
+        p = self.page
+        p.set_viewport_size({'width': 360, 'height': 800})
+        self.assertTrue(p.locator('.summary').is_hidden())
+        p.get_by_role('button', name='Explorar productos').click()
+        self.assertEqual(p.evaluate('document.activeElement.id'), 'search')
+        p.locator('[data-add="yerba-canarias-1-kg"]').click()
+        self.assertTrue(p.locator('.summary').is_visible())
+
     def test_lista_con_producto_tiene_salto_de_teclado_antes_del_catalogo(self):
         p = self.page
         p.set_viewport_size({'width': 360, 'height': 800})
