@@ -6,6 +6,16 @@ import tests.test_lista_compras as base
 class MobileReviewTest(unittest.TestCase):
     setUp = base.ListaComprasTest.setUp
     tearDown = base.ListaComprasTest.tearDown
+    def test_lista_con_producto_tiene_salto_de_teclado_antes_del_catalogo(self):
+        p = self.page
+        p.set_viewport_size({'width': 360, 'height': 800})
+        p.locator('[data-add="yerba-canarias-1-kg"]').click()
+        p.reload()
+        p.keyboard.press('Tab')
+        self.assertEqual(p.evaluate('document.activeElement.id'), 'skip-list')
+        p.keyboard.press('Enter')
+        self.assertTrue(p.evaluate("document.activeElement.hasAttribute('data-bought')"))
+
     def test_objetivos_tactiles_miden_al_menos_44(self):
         p = self.page
         p.set_viewport_size({'width': 360, 'height': 800})
