@@ -6,6 +6,17 @@ import tests.test_lista_compras as base
 class MobileReviewTest(unittest.TestCase):
     setUp = base.ListaComprasTest.setUp
     tearDown = base.ListaComprasTest.tearDown
+    def test_objetivos_tactiles_miden_al_menos_44(self):
+        p = self.page
+        p.set_viewport_size({'width': 360, 'height': 800})
+        p.locator('[data-add="yerba-canarias-1-kg"]').click()
+        p.wait_for_function("document.querySelector('.add-btn').getAnimations().length === 0")
+        for selector in ('.add-btn', '.check-wrap', '.remove-btn', '.photo-btn'):
+            with self.subTest(selector=selector):
+                box = p.locator(selector).first.bounding_box()
+                self.assertGreaterEqual(box['width'], 44, selector)
+                self.assertGreaterEqual(box['height'], 44, selector)
+
     def test_catalogo_visible_en_primera_pantalla_360(self):
         p = self.page
         p.set_viewport_size({'width': 360, 'height': 800})

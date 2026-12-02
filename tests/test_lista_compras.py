@@ -32,6 +32,7 @@ class ListaComprasTest(unittest.TestCase):
         self.assertIn('$ 564', p.locator('#total').inner_text())
         row.locator('[data-bought]').check()
         self.assertIn('Comprado', row.inner_text())
+        p.wait_for_function("JSON.parse(localStorage.getItem('la-lista-v1') || '{}')['yerba-canarias-1-kg']?.bought === true")
         p.reload()
         self.assertEqual(p.locator('#shopping-list [data-product-id]').first.locator('[data-qty]').input_value(), '3')
         self.assertTrue(p.locator('#shopping-list [data-product-id]').first.locator('[data-bought]').is_checked())
