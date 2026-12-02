@@ -2,6 +2,7 @@
 import pathlib
 import unittest
 from playwright.sync_api import sync_playwright
+import tests.support as support
 
 APP = (pathlib.Path(__file__).resolve().parents[1] / 'index.html').as_uri()
 
@@ -19,6 +20,7 @@ class ListaComprasTest(unittest.TestCase):
 
     def test_buscar_filtrar_y_agregar_con_cantidad_total_y_comprado(self):
         p = self.page
+        p.goto(support.HTTP_APP)
         p.locator('#search').fill('Canarias')
         self.assertGreater(p.locator('#catalog-list [data-product-id]').count(), 0)
         p.locator('#category').select_option(label='Yerba y mate')
@@ -39,6 +41,7 @@ class ListaComprasTest(unittest.TestCase):
 
     def test_cambiar_foto_y_persistir_tras_recarga(self):
         p = self.page
+        p.goto(support.HTTP_APP)
         p.locator('[data-add="yerba-canarias-1-kg"]').click()
         p.locator('#shopping-list [data-photo]').set_input_files({
             'name': 'foto-propia.png',

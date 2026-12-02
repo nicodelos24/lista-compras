@@ -6,6 +6,31 @@ import tests.test_lista_compras as base
 class MobileReviewTest(unittest.TestCase):
     setUp = base.ListaComprasTest.setUp
     tearDown = base.ListaComprasTest.tearDown
+    def test_quitar_da_deshacer_con_foto_cantidad_y_foco(self):
+        p = self.page
+        p.goto(base.support.HTTP_APP)
+        p.set_viewport_size({'width': 360, 'height': 800})
+        p.locator('[data-add="yerba-canarias-1-kg"]').click()
+        row = p.locator('#shopping-list [data-product-id]').first
+        row.locator('[data-qty]').fill('3')
+        row.locator('[data-qty]').dispatch_event('change')
+        row.locator('[data-photo]').set_input_files({
+            'name': 'propia.png', 'mimeType': 'image/png',
+            'buffer': bytes.fromhex('89504e470d0a1a0a0000000d49484452000000010000000108060000001f15c4890000000b49444154789c636000020000050001a5f645400000000049454e44ae426082')
+        })
+        p.wait_for_function("document.querySelector('.item-photo')?.src.startsWith('data:image/jpeg')")
+        photo = p.locator('.item-photo').get_attribute('src')
+        p.locator('[data-remove]').focus()
+        p.keyboard.press('Enter')
+        self.assertEqual(p.locator('#shopping-list [data-product-id]').count(), 0)
+        self.assertEqual(p.evaluate('document.activeElement.id'), 'undo-button')
+        p.keyboard.press('Enter')
+        row = p.locator('#shopping-list [data-product-id]').first
+        self.assertEqual(row.locator('[data-qty]').input_value(), '3')
+        self.assertEqual(row.locator('.item-photo').get_attribute('src'), photo)
+        p.reload()
+        self.assertEqual(p.locator('.item-photo').get_attribute('src'), photo)
+
     def test_vacio_ofrece_explorar_y_oculta_resumen_redundante(self):
         p = self.page
         p.set_viewport_size({'width': 360, 'height': 800})
@@ -17,6 +42,7 @@ class MobileReviewTest(unittest.TestCase):
 
     def test_lista_con_producto_tiene_salto_de_teclado_antes_del_catalogo(self):
         p = self.page
+        p.goto(base.support.HTTP_APP)
         p.set_viewport_size({'width': 360, 'height': 800})
         p.locator('[data-add="yerba-canarias-1-kg"]').click()
         p.reload()
