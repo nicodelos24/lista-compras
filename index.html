@@ -200,31 +200,75 @@ const iconEmpty='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18l-2
 // navegadores. Son los MISMOS 91 productos genéricos de productos.json
 // (id, nombre, categoría, precio), agrupados por categoría para leerlos.
 const embeddedCatalog=[
-["Almacén",[["arroz","Arroz",75],["fideos","Fideos",65],["polenta","Polenta",45],["harina","Harina",60],["pan","Pan",50],["aceite-girasol","Aceite girasol",110],
-  ["aceite-de-oliva","Aceite de oliva",280],["azucar","Azúcar",55],["sal","Sal",25],["cafe","Café",230],["te","Té",95],["miel","Miel",140],
-  ["dulce-de-membrillo","Dulce de membrillo",100],["dulce-de-batata","Dulce de batata",90],["lentejas","Lentejas",70],["porotos","Porotos",85],
-  ["gofio","Gofio",105],["cacao","Cacao",170],["pure-de-tomate","Puré de tomate",55],["atun","Atún",100],["mayonesa","Mayonesa",110],["ketchup","Ketchup",95],
-  ["vinagre","Vinagre",50],["gelatina","Gelatina",35],["salchichas","Salchichas",130],["aceitunas","Aceitunas",95]]],
-["Bebidas",[["agua-sin-gas","Agua sin gas",82],["agua-con-gas","Agua con gas",79],["gaseosa","Gaseosa",148],["jugo-en-polvo","Jugo en polvo",35],
-  ["jugo-saborizado","Jugo saborizado",118],["cerveza","Cerveza",90],["vino","Vino",220],["energizante","Energizante",85]]],
-["Galletitas y alfajores",[["alfajor","Alfajor",65],["galletitas-rellenas","Galletitas rellenas",30],["galletitas-surtidas","Galletitas surtidas",155],
-  ["galletita-maria","Galletita maría",90],["galletitas-banadas","Galletitas bañadas",100],["bizcochos","Bizcochos",60],["tostadas","Tostadas",85],
-  ["galletitas-de-agua","Galletitas de agua",70]]],
-["Lácteos",[["leche","Leche",65],["yogur","Yogur",90],["queso","Queso",320],["queso-crema","Queso crema",190],["queso-rallado","Queso rallado",250],
-  ["manteca","Manteca",107],["dulce-de-leche","Dulce de leche",135],["crema-de-leche","Crema de leche",85],["flan","Flan",70],
-  ["leche-chocolatada","Leche chocolatada",45]]],
-["Limpieza",[["detergente-ropa","Detergente ropa",135],["jabon-en-polvo","Jabón en polvo",200],["detergente-lavavajillas","Detergente lavavajillas",180],
-  ["lavandina","Lavandina",90],["limpiador","Limpiador",100],["quitagrasa","Quitagrasa",95],["papel-higienico","Papel higiénico",120],
-  ["papel-de-cocina","Papel de cocina",60],["bolsas-de-residuos","Bolsas de residuos",70],["desodorante-de-ambiente","Desodorante de ambiente",90],
-  ["esponja","Esponja",45],["papel-de-aluminio","Papel de aluminio",95]]],
-["Yerba y mate",[["yerba","Yerba",210],["mate","Mate",350],["bombilla","Bombilla",180],["termo","Termo",850],["bolso-matero","Bolso matero",280]]],
-["Verdulería",[["papa","Papa",40],["cebolla","Cebolla",50],["zanahoria","Zanahoria",45],["tomate","Tomate",95],["lechuga","Lechuga",55],
-  ["mandioca","Mandioca",65],["zapallo","Zapallo",55],["batata","Batata",55],["manzana","Manzana",95],["banana","Banana",65],["naranja","Naranja",55],
-  ["pera","Pera",95]]],
-["Perfumería",[["jabon-de-tocador","Jabón de tocador",45],["shampoo","Shampoo",170],["acondicionador","Acondicionador",170],["crema-dental","Crema dental",90],
-  ["enjuague-bucal","Enjuague bucal",130],["cepillo-de-dientes","Cepillo de dientes",85],["desodorante","Desodorante",140],
-  ["crema-corporal","Crema corporal",160],["toallitas-femeninas","Toallitas femeninas",130],["panales","Pañales",420]]]
-].flatMap(([categoria,items])=>items.map(([id,nombre,precio_uyu])=>({id,nombre,categoria,precio_uyu,archivo_imagen:`productos/${id}.jpg`})));
+["Almacén",[["arroz","Arroz",75,"Bolsa de arroz con granos a la vista"],["fideos","Fideos",65,"Paquete de fideos largos"],
+  ["polenta","Polenta",45,"Paquete de polenta de maíz"],
+  ["harina","Harina",60,"Bolsa de harina con una espiga de trigo"],
+  ["pan","Pan",50,"Pan casero con tres cortes arriba"],
+  ["aceite-girasol","Aceite girasol",110,"Botella de aceite de girasol"],
+  ["aceite-de-oliva","Aceite de oliva",280,"Botella de aceite de oliva"],
+  ["azucar","Azúcar",55,"Bolsa de azúcar con terrones"],["sal","Sal",25,"Salero con sal cayendo"],
+  ["cafe","Café",230,"Frasco de café en grano"],["te","Té",95,"Caja de té con un saquito colgando"],
+  ["miel","Miel",140,"Frasco de miel"],
+  ["dulce-de-membrillo","Dulce de membrillo",100,"Pan de dulce de membrillo cortado"],
+  ["dulce-de-batata","Dulce de batata",90,"Pan de dulce de batata cortado"],
+  ["lentejas","Lentejas",70,"Bolsa de lentejas"],["porotos","Porotos",85,"Bolsa de porotos"],
+  ["gofio","Gofio",105,"Paquete de gofio con el polvo tostado"],["cacao","Cacao",170,"Lata de cacao en polvo"],
+  ["pure-de-tomate","Puré de tomate",55,"Caja de puré de tomate"],["atun","Atún",100,"Lata de atún con anilla"],
+  ["mayonesa","Mayonesa",110,"Pomo de mayonesa"],["ketchup","Ketchup",95,"Pomo de kétchup"],
+  ["vinagre","Vinagre",50,"Botella de vinagre"],["gelatina","Gelatina",35,"Caja de gelatina"],
+  ["salchichas","Salchichas",130,"Paquete de salchichas"],["aceitunas","Aceitunas",95,"Frasco de aceitunas"]]],
+["Bebidas",[["agua-sin-gas","Agua sin gas",82,"Botella de agua sin gas"],
+  ["agua-con-gas","Agua con gas",79,"Botella de agua con gas"],["gaseosa","Gaseosa",148,"Botella de gaseosa"],
+  ["jugo-en-polvo","Jugo en polvo",35,"Sobre de jugo en polvo"],
+  ["jugo-saborizado","Jugo saborizado",118,"Botella de jugo saborizado"],
+  ["cerveza","Cerveza",90,"Botella de cerveza"],["vino","Vino",220,"Botella de vino"],
+  ["energizante","Energizante",85,"Lata de bebida energizante"]]],
+["Galletitas y alfajores",[["alfajor","Alfajor",65,"Alfajor bañado, cortado al medio"],
+  ["galletitas-rellenas","Galletitas rellenas",30,"Paquete de galletitas rellenas"],
+  ["galletitas-surtidas","Galletitas surtidas",155,"Caja de galletitas surtidas"],
+  ["galletita-maria","Galletita maría",90,"Paquete de galletitas tipo maría"],
+  ["galletitas-banadas","Galletitas bañadas",100,"Paquete de galletitas bañadas en chocolate"],
+  ["bizcochos","Bizcochos",60,"Bizcochos de panadería"],["tostadas","Tostadas",85,"Paquete de tostadas"],
+  ["galletitas-de-agua","Galletitas de agua",70,"Paquete de galletitas de agua"]]],
+["Lácteos",[["leche","Leche",65,"Cartón de leche"],["yogur","Yogur",90,"Pote de yogur"],
+  ["queso","Queso",320,"Cuña de queso con ojos"],["queso-crema","Queso crema",190,"Pote de queso crema"],
+  ["queso-rallado","Queso rallado",250,"Sobre de queso rallado"],
+  ["manteca","Manteca",107,"Pan de manteca en su envoltorio"],
+  ["dulce-de-leche","Dulce de leche",135,"Pote de dulce de leche"],
+  ["crema-de-leche","Crema de leche",85,"Cartón de crema de leche"],
+  ["flan","Flan",70,"Flan con caramelo en un plato"],
+  ["leche-chocolatada","Leche chocolatada",45,"Cartón de leche chocolatada con pajita"]]],
+["Limpieza",[["detergente-ropa","Detergente ropa",135,"Bidón de detergente para ropa con asa"],
+  ["jabon-en-polvo","Jabón en polvo",200,"Caja de jabón en polvo"],
+  ["detergente-lavavajillas","Detergente lavavajillas",180,"Botella de detergente para lavar los platos"],
+  ["lavandina","Lavandina",90,"Botella de lavandina"],["limpiador","Limpiador",100,"Limpiador con gatillo"],
+  ["quitagrasa","Quitagrasa",95,"Quitagrasa con gatillo"],
+  ["papel-higienico","Papel higiénico",120,"Rollo de papel higiénico"],
+  ["papel-de-cocina","Papel de cocina",60,"Rollo de papel de cocina"],
+  ["bolsas-de-residuos","Bolsas de residuos",70,"Bolsa de residuos cerrada con un nudo"],
+  ["desodorante-de-ambiente","Desodorante de ambiente",90,"Aerosol desodorante de ambiente"],
+  ["esponja","Esponja",45,"Esponja de dos capas"],
+  ["papel-de-aluminio","Papel de aluminio",95,"Caja de papel de aluminio con el rollo"]]],
+["Yerba y mate",[["yerba","Yerba",210,"Paquete de yerba"],["mate","Mate",350,"Mate de calabaza con bombilla"],
+  ["bombilla","Bombilla",180,"Bombilla de mate"],["termo","Termo",850,"Termo con tapa"],
+  ["bolso-matero","Bolso matero",280,"Bolso matero con correa"]]],
+["Verdulería",[["papa","Papa",40,"Papa entera con la piel marcada"],["cebolla","Cebolla",50,"Cebolla entera con el tallo"],
+  ["zanahoria","Zanahoria",45,"Zanahoria con sus hojas verdes"],
+  ["tomate","Tomate",95,"Tomate rojo con el cabito verde"],["lechuga","Lechuga",55,"Lechuga de hojas abiertas"],
+  ["mandioca","Mandioca",65,"Raíz de mandioca"],["zapallo","Zapallo",55,"Zapallo con sus gajos marcados"],
+  ["batata","Batata",55,"Batata de piel morada"],["manzana","Manzana",95,"Manzana roja con una hoja"],
+  ["banana","Banana",65,"Banana madura"],["naranja","Naranja",55,"Naranja con los gajos marcados"],
+  ["pera","Pera",95,"Pera verde con una hoja"]]],
+["Perfumería",[["jabon-de-tocador","Jabón de tocador",45,"Jabón con espuma"],["shampoo","Shampoo",170,"Botella de shampoo"],
+  ["acondicionador","Acondicionador",170,"Botella de acondicionador"],
+  ["crema-dental","Crema dental",90,"Pomo de crema dental"],
+  ["enjuague-bucal","Enjuague bucal",130,"Botella de enjuague bucal"],
+  ["cepillo-de-dientes","Cepillo de dientes",85,"Cepillo de dientes con las cerdas hacia arriba"],
+  ["desodorante","Desodorante",140,"Desodorante en aerosol"],
+  ["crema-corporal","Crema corporal",160,"Pote de crema corporal"],
+  ["toallitas-femeninas","Toallitas femeninas",130,"Paquete de toallitas femeninas"],
+  ["panales","Pañales",420,"Paquete de pañales"]]]
+].flatMap(([categoria,items])=>items.map(([id,nombre,precio_uyu,texto_alternativo])=>({id,nombre,categoria,precio_uyu,archivo_imagen:`productos/${id}.svg`,texto_alternativo})));
 /* Íconos SVG propios, uno por categoría: cuando el producto no tiene foto
    todavía, la tarjeta muestra el dibujo de su categoría en vez de un hueco
    o una imagen rota. Mismo trazo que el resto de la app (rejilla 24). */
@@ -242,7 +286,12 @@ function iconCategoria(categoria){return `<svg viewBox="0 0 24 24" aria-hidden="
 /* La foto va ENCIMA del ícono: si el archivo no existe (o todavía no se
    subió), el `error` la esconde y abajo ya está el dibujo de la categoría.
    Nunca queda un hueco ni el ícono de imagen rota del navegador. */
-function photoHtml(p,src,clase){return `<span class="photo-icon">${iconCategoria(p.categoria)}</span><img class="${clase}" src="${safe(src)}" alt="" loading="lazy" data-foto>`}
+/* El texto alternativo describe EL DIBUJO («Bolsa de arroz»), no repite el
+   nombre que ya está en el <h3>; si el usuario subió su propia foto, se lo
+   decimos, que es justo lo que no se ve. `width`/`height` fijan la
+   proporción 1:1 antes de descargar nada: la grilla no salta al cargar. */
+function altDe(p,propia){return propia?`Foto propia de ${p.nombre}`:(p.texto_alternativo||`Ilustración de ${p.nombre}`)}
+function photoHtml(p,src,clase){return `<span class="photo-icon">${iconCategoria(p.categoria)}</span><img class="${clase}" src="${safe(src)}" alt="${safe(altDe(p,src!==p.archivo_imagen))}" width="96" height="96" loading="lazy" decoding="async" data-foto>`}
 document.addEventListener('error',e=>{const img=e.target;if(img instanceof HTMLImageElement&&img.hasAttribute('data-foto'))img.hidden=true},true);
 const storageKey='la-lista-v1';
 const $=id=>document.getElementById(id);

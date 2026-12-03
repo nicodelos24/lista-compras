@@ -4,727 +4,818 @@
     "nombre": "Arroz",
     "categoria": "Almacén",
     "precio_uyu": 75,
-    "archivo_imagen": "productos/arroz.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/arroz.svg",
+    "texto_alternativo": "Bolsa de arroz con granos a la vista",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "fideos",
     "nombre": "Fideos",
     "categoria": "Almacén",
     "precio_uyu": 65,
-    "archivo_imagen": "productos/fideos.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/fideos.svg",
+    "texto_alternativo": "Paquete de fideos largos",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "polenta",
     "nombre": "Polenta",
     "categoria": "Almacén",
     "precio_uyu": 45,
-    "archivo_imagen": "productos/polenta.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/polenta.svg",
+    "texto_alternativo": "Paquete de polenta de maíz",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "harina",
     "nombre": "Harina",
     "categoria": "Almacén",
     "precio_uyu": 60,
-    "archivo_imagen": "productos/harina.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/harina.svg",
+    "texto_alternativo": "Bolsa de harina con una espiga de trigo",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "pan",
     "nombre": "Pan",
     "categoria": "Almacén",
     "precio_uyu": 50,
-    "archivo_imagen": "productos/pan.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/pan.svg",
+    "texto_alternativo": "Pan casero con tres cortes arriba",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "aceite-girasol",
     "nombre": "Aceite girasol",
     "categoria": "Almacén",
     "precio_uyu": 110,
-    "archivo_imagen": "productos/aceite-girasol.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/aceite-girasol.svg",
+    "texto_alternativo": "Botella de aceite de girasol",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "aceite-de-oliva",
     "nombre": "Aceite de oliva",
     "categoria": "Almacén",
     "precio_uyu": 280,
-    "archivo_imagen": "productos/aceite-de-oliva.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/aceite-de-oliva.svg",
+    "texto_alternativo": "Botella de aceite de oliva",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "azucar",
     "nombre": "Azúcar",
     "categoria": "Almacén",
     "precio_uyu": 55,
-    "archivo_imagen": "productos/azucar.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/azucar.svg",
+    "texto_alternativo": "Bolsa de azúcar con terrones",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "sal",
     "nombre": "Sal",
     "categoria": "Almacén",
     "precio_uyu": 25,
-    "archivo_imagen": "productos/sal.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/sal.svg",
+    "texto_alternativo": "Salero con sal cayendo",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "cafe",
     "nombre": "Café",
     "categoria": "Almacén",
     "precio_uyu": 230,
-    "archivo_imagen": "productos/cafe.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/cafe.svg",
+    "texto_alternativo": "Frasco de café en grano",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "te",
     "nombre": "Té",
     "categoria": "Almacén",
     "precio_uyu": 95,
-    "archivo_imagen": "productos/te.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/te.svg",
+    "texto_alternativo": "Caja de té con un saquito colgando",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "miel",
     "nombre": "Miel",
     "categoria": "Almacén",
     "precio_uyu": 140,
-    "archivo_imagen": "productos/miel.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/miel.svg",
+    "texto_alternativo": "Frasco de miel",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "dulce-de-membrillo",
     "nombre": "Dulce de membrillo",
     "categoria": "Almacén",
     "precio_uyu": 100,
-    "archivo_imagen": "productos/dulce-de-membrillo.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/dulce-de-membrillo.svg",
+    "texto_alternativo": "Pan de dulce de membrillo cortado",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "dulce-de-batata",
     "nombre": "Dulce de batata",
     "categoria": "Almacén",
     "precio_uyu": 90,
-    "archivo_imagen": "productos/dulce-de-batata.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/dulce-de-batata.svg",
+    "texto_alternativo": "Pan de dulce de batata cortado",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "lentejas",
     "nombre": "Lentejas",
     "categoria": "Almacén",
     "precio_uyu": 70,
-    "archivo_imagen": "productos/lentejas.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/lentejas.svg",
+    "texto_alternativo": "Bolsa de lentejas",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "porotos",
     "nombre": "Porotos",
     "categoria": "Almacén",
     "precio_uyu": 85,
-    "archivo_imagen": "productos/porotos.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/porotos.svg",
+    "texto_alternativo": "Bolsa de porotos",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "gofio",
     "nombre": "Gofio",
     "categoria": "Almacén",
     "precio_uyu": 105,
-    "archivo_imagen": "productos/gofio.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/gofio.svg",
+    "texto_alternativo": "Paquete de gofio con el polvo tostado",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "cacao",
     "nombre": "Cacao",
     "categoria": "Almacén",
     "precio_uyu": 170,
-    "archivo_imagen": "productos/cacao.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/cacao.svg",
+    "texto_alternativo": "Lata de cacao en polvo",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "pure-de-tomate",
     "nombre": "Puré de tomate",
     "categoria": "Almacén",
     "precio_uyu": 55,
-    "archivo_imagen": "productos/pure-de-tomate.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/pure-de-tomate.svg",
+    "texto_alternativo": "Caja de puré de tomate",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "atun",
     "nombre": "Atún",
     "categoria": "Almacén",
     "precio_uyu": 100,
-    "archivo_imagen": "productos/atun.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/atun.svg",
+    "texto_alternativo": "Lata de atún con anilla",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "mayonesa",
     "nombre": "Mayonesa",
     "categoria": "Almacén",
     "precio_uyu": 110,
-    "archivo_imagen": "productos/mayonesa.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/mayonesa.svg",
+    "texto_alternativo": "Pomo de mayonesa",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "ketchup",
     "nombre": "Ketchup",
     "categoria": "Almacén",
     "precio_uyu": 95,
-    "archivo_imagen": "productos/ketchup.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/ketchup.svg",
+    "texto_alternativo": "Pomo de kétchup",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "vinagre",
     "nombre": "Vinagre",
     "categoria": "Almacén",
     "precio_uyu": 50,
-    "archivo_imagen": "productos/vinagre.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/vinagre.svg",
+    "texto_alternativo": "Botella de vinagre",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "gelatina",
     "nombre": "Gelatina",
     "categoria": "Almacén",
     "precio_uyu": 35,
-    "archivo_imagen": "productos/gelatina.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/gelatina.svg",
+    "texto_alternativo": "Caja de gelatina",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "salchichas",
     "nombre": "Salchichas",
     "categoria": "Almacén",
     "precio_uyu": 130,
-    "archivo_imagen": "productos/salchichas.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/salchichas.svg",
+    "texto_alternativo": "Paquete de salchichas",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "aceitunas",
     "nombre": "Aceitunas",
     "categoria": "Almacén",
     "precio_uyu": 95,
-    "archivo_imagen": "productos/aceitunas.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/aceitunas.svg",
+    "texto_alternativo": "Frasco de aceitunas",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "agua-sin-gas",
     "nombre": "Agua sin gas",
     "categoria": "Bebidas",
     "precio_uyu": 82,
-    "archivo_imagen": "productos/agua-sin-gas.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/agua-sin-gas.svg",
+    "texto_alternativo": "Botella de agua sin gas",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "agua-con-gas",
     "nombre": "Agua con gas",
     "categoria": "Bebidas",
     "precio_uyu": 79,
-    "archivo_imagen": "productos/agua-con-gas.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/agua-con-gas.svg",
+    "texto_alternativo": "Botella de agua con gas",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "gaseosa",
     "nombre": "Gaseosa",
     "categoria": "Bebidas",
     "precio_uyu": 148,
-    "archivo_imagen": "productos/gaseosa.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/gaseosa.svg",
+    "texto_alternativo": "Botella de gaseosa",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "jugo-en-polvo",
     "nombre": "Jugo en polvo",
     "categoria": "Bebidas",
     "precio_uyu": 35,
-    "archivo_imagen": "productos/jugo-en-polvo.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/jugo-en-polvo.svg",
+    "texto_alternativo": "Sobre de jugo en polvo",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "jugo-saborizado",
     "nombre": "Jugo saborizado",
     "categoria": "Bebidas",
     "precio_uyu": 118,
-    "archivo_imagen": "productos/jugo-saborizado.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/jugo-saborizado.svg",
+    "texto_alternativo": "Botella de jugo saborizado",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "cerveza",
     "nombre": "Cerveza",
     "categoria": "Bebidas",
     "precio_uyu": 90,
-    "archivo_imagen": "productos/cerveza.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/cerveza.svg",
+    "texto_alternativo": "Botella de cerveza",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "vino",
     "nombre": "Vino",
     "categoria": "Bebidas",
     "precio_uyu": 220,
-    "archivo_imagen": "productos/vino.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/vino.svg",
+    "texto_alternativo": "Botella de vino",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "energizante",
     "nombre": "Energizante",
     "categoria": "Bebidas",
     "precio_uyu": 85,
-    "archivo_imagen": "productos/energizante.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/energizante.svg",
+    "texto_alternativo": "Lata de bebida energizante",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "alfajor",
     "nombre": "Alfajor",
     "categoria": "Galletitas y alfajores",
     "precio_uyu": 65,
-    "archivo_imagen": "productos/alfajor.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/alfajor.svg",
+    "texto_alternativo": "Alfajor bañado, cortado al medio",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "galletitas-rellenas",
     "nombre": "Galletitas rellenas",
     "categoria": "Galletitas y alfajores",
     "precio_uyu": 30,
-    "archivo_imagen": "productos/galletitas-rellenas.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/galletitas-rellenas.svg",
+    "texto_alternativo": "Paquete de galletitas rellenas",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "galletitas-surtidas",
     "nombre": "Galletitas surtidas",
     "categoria": "Galletitas y alfajores",
     "precio_uyu": 155,
-    "archivo_imagen": "productos/galletitas-surtidas.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/galletitas-surtidas.svg",
+    "texto_alternativo": "Caja de galletitas surtidas",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "galletita-maria",
     "nombre": "Galletita maría",
     "categoria": "Galletitas y alfajores",
     "precio_uyu": 90,
-    "archivo_imagen": "productos/galletita-maria.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/galletita-maria.svg",
+    "texto_alternativo": "Paquete de galletitas tipo maría",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "galletitas-banadas",
     "nombre": "Galletitas bañadas",
     "categoria": "Galletitas y alfajores",
     "precio_uyu": 100,
-    "archivo_imagen": "productos/galletitas-banadas.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/galletitas-banadas.svg",
+    "texto_alternativo": "Paquete de galletitas bañadas en chocolate",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "bizcochos",
     "nombre": "Bizcochos",
     "categoria": "Galletitas y alfajores",
     "precio_uyu": 60,
-    "archivo_imagen": "productos/bizcochos.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/bizcochos.svg",
+    "texto_alternativo": "Bizcochos de panadería",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "tostadas",
     "nombre": "Tostadas",
     "categoria": "Galletitas y alfajores",
     "precio_uyu": 85,
-    "archivo_imagen": "productos/tostadas.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/tostadas.svg",
+    "texto_alternativo": "Paquete de tostadas",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "galletitas-de-agua",
     "nombre": "Galletitas de agua",
     "categoria": "Galletitas y alfajores",
     "precio_uyu": 70,
-    "archivo_imagen": "productos/galletitas-de-agua.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/galletitas-de-agua.svg",
+    "texto_alternativo": "Paquete de galletitas de agua",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "leche",
     "nombre": "Leche",
     "categoria": "Lácteos",
     "precio_uyu": 65,
-    "archivo_imagen": "productos/leche.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/leche.svg",
+    "texto_alternativo": "Cartón de leche",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "yogur",
     "nombre": "Yogur",
     "categoria": "Lácteos",
     "precio_uyu": 90,
-    "archivo_imagen": "productos/yogur.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/yogur.svg",
+    "texto_alternativo": "Pote de yogur",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "queso",
     "nombre": "Queso",
     "categoria": "Lácteos",
     "precio_uyu": 320,
-    "archivo_imagen": "productos/queso.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/queso.svg",
+    "texto_alternativo": "Cuña de queso con ojos",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "queso-crema",
     "nombre": "Queso crema",
     "categoria": "Lácteos",
     "precio_uyu": 190,
-    "archivo_imagen": "productos/queso-crema.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/queso-crema.svg",
+    "texto_alternativo": "Pote de queso crema",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "queso-rallado",
     "nombre": "Queso rallado",
     "categoria": "Lácteos",
     "precio_uyu": 250,
-    "archivo_imagen": "productos/queso-rallado.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/queso-rallado.svg",
+    "texto_alternativo": "Sobre de queso rallado",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "manteca",
     "nombre": "Manteca",
     "categoria": "Lácteos",
     "precio_uyu": 107,
-    "archivo_imagen": "productos/manteca.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/manteca.svg",
+    "texto_alternativo": "Pan de manteca en su envoltorio",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "dulce-de-leche",
     "nombre": "Dulce de leche",
     "categoria": "Lácteos",
     "precio_uyu": 135,
-    "archivo_imagen": "productos/dulce-de-leche.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/dulce-de-leche.svg",
+    "texto_alternativo": "Pote de dulce de leche",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "crema-de-leche",
     "nombre": "Crema de leche",
     "categoria": "Lácteos",
     "precio_uyu": 85,
-    "archivo_imagen": "productos/crema-de-leche.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/crema-de-leche.svg",
+    "texto_alternativo": "Cartón de crema de leche",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "flan",
     "nombre": "Flan",
     "categoria": "Lácteos",
     "precio_uyu": 70,
-    "archivo_imagen": "productos/flan.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/flan.svg",
+    "texto_alternativo": "Flan con caramelo en un plato",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "leche-chocolatada",
     "nombre": "Leche chocolatada",
     "categoria": "Lácteos",
     "precio_uyu": 45,
-    "archivo_imagen": "productos/leche-chocolatada.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/leche-chocolatada.svg",
+    "texto_alternativo": "Cartón de leche chocolatada con pajita",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "detergente-ropa",
     "nombre": "Detergente ropa",
     "categoria": "Limpieza",
     "precio_uyu": 135,
-    "archivo_imagen": "productos/detergente-ropa.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/detergente-ropa.svg",
+    "texto_alternativo": "Bidón de detergente para ropa con asa",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "jabon-en-polvo",
     "nombre": "Jabón en polvo",
     "categoria": "Limpieza",
     "precio_uyu": 200,
-    "archivo_imagen": "productos/jabon-en-polvo.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/jabon-en-polvo.svg",
+    "texto_alternativo": "Caja de jabón en polvo",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "detergente-lavavajillas",
     "nombre": "Detergente lavavajillas",
     "categoria": "Limpieza",
     "precio_uyu": 180,
-    "archivo_imagen": "productos/detergente-lavavajillas.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/detergente-lavavajillas.svg",
+    "texto_alternativo": "Botella de detergente para lavar los platos",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "lavandina",
     "nombre": "Lavandina",
     "categoria": "Limpieza",
     "precio_uyu": 90,
-    "archivo_imagen": "productos/lavandina.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/lavandina.svg",
+    "texto_alternativo": "Botella de lavandina",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "limpiador",
     "nombre": "Limpiador",
     "categoria": "Limpieza",
     "precio_uyu": 100,
-    "archivo_imagen": "productos/limpiador.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/limpiador.svg",
+    "texto_alternativo": "Limpiador con gatillo",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "quitagrasa",
     "nombre": "Quitagrasa",
     "categoria": "Limpieza",
     "precio_uyu": 95,
-    "archivo_imagen": "productos/quitagrasa.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/quitagrasa.svg",
+    "texto_alternativo": "Quitagrasa con gatillo",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "papel-higienico",
     "nombre": "Papel higiénico",
     "categoria": "Limpieza",
     "precio_uyu": 120,
-    "archivo_imagen": "productos/papel-higienico.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/papel-higienico.svg",
+    "texto_alternativo": "Rollo de papel higiénico",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "papel-de-cocina",
     "nombre": "Papel de cocina",
     "categoria": "Limpieza",
     "precio_uyu": 60,
-    "archivo_imagen": "productos/papel-de-cocina.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/papel-de-cocina.svg",
+    "texto_alternativo": "Rollo de papel de cocina",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "bolsas-de-residuos",
     "nombre": "Bolsas de residuos",
     "categoria": "Limpieza",
     "precio_uyu": 70,
-    "archivo_imagen": "productos/bolsas-de-residuos.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/bolsas-de-residuos.svg",
+    "texto_alternativo": "Bolsa de residuos cerrada con un nudo",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "desodorante-de-ambiente",
     "nombre": "Desodorante de ambiente",
     "categoria": "Limpieza",
     "precio_uyu": 90,
-    "archivo_imagen": "productos/desodorante-de-ambiente.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/desodorante-de-ambiente.svg",
+    "texto_alternativo": "Aerosol desodorante de ambiente",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "esponja",
     "nombre": "Esponja",
     "categoria": "Limpieza",
     "precio_uyu": 45,
-    "archivo_imagen": "productos/esponja.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/esponja.svg",
+    "texto_alternativo": "Esponja de dos capas",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "papel-de-aluminio",
     "nombre": "Papel de aluminio",
     "categoria": "Limpieza",
     "precio_uyu": 95,
-    "archivo_imagen": "productos/papel-de-aluminio.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/papel-de-aluminio.svg",
+    "texto_alternativo": "Caja de papel de aluminio con el rollo",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "yerba",
     "nombre": "Yerba",
     "categoria": "Yerba y mate",
     "precio_uyu": 210,
-    "archivo_imagen": "productos/yerba.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/yerba.svg",
+    "texto_alternativo": "Paquete de yerba",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "mate",
     "nombre": "Mate",
     "categoria": "Yerba y mate",
     "precio_uyu": 350,
-    "archivo_imagen": "productos/mate.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/mate.svg",
+    "texto_alternativo": "Mate de calabaza con bombilla",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "bombilla",
     "nombre": "Bombilla",
     "categoria": "Yerba y mate",
     "precio_uyu": 180,
-    "archivo_imagen": "productos/bombilla.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/bombilla.svg",
+    "texto_alternativo": "Bombilla de mate",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "termo",
     "nombre": "Termo",
     "categoria": "Yerba y mate",
     "precio_uyu": 850,
-    "archivo_imagen": "productos/termo.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/termo.svg",
+    "texto_alternativo": "Termo con tapa",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "bolso-matero",
     "nombre": "Bolso matero",
     "categoria": "Yerba y mate",
     "precio_uyu": 280,
-    "archivo_imagen": "productos/bolso-matero.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/bolso-matero.svg",
+    "texto_alternativo": "Bolso matero con correa",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "papa",
     "nombre": "Papa",
     "categoria": "Verdulería",
     "precio_uyu": 40,
-    "archivo_imagen": "productos/papa.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/papa.svg",
+    "texto_alternativo": "Papa entera con la piel marcada",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "cebolla",
     "nombre": "Cebolla",
     "categoria": "Verdulería",
     "precio_uyu": 50,
-    "archivo_imagen": "productos/cebolla.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/cebolla.svg",
+    "texto_alternativo": "Cebolla entera con el tallo",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "zanahoria",
     "nombre": "Zanahoria",
     "categoria": "Verdulería",
     "precio_uyu": 45,
-    "archivo_imagen": "productos/zanahoria.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/zanahoria.svg",
+    "texto_alternativo": "Zanahoria con sus hojas verdes",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "tomate",
     "nombre": "Tomate",
     "categoria": "Verdulería",
     "precio_uyu": 95,
-    "archivo_imagen": "productos/tomate.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/tomate.svg",
+    "texto_alternativo": "Tomate rojo con el cabito verde",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "lechuga",
     "nombre": "Lechuga",
     "categoria": "Verdulería",
     "precio_uyu": 55,
-    "archivo_imagen": "productos/lechuga.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/lechuga.svg",
+    "texto_alternativo": "Lechuga de hojas abiertas",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "mandioca",
     "nombre": "Mandioca",
     "categoria": "Verdulería",
     "precio_uyu": 65,
-    "archivo_imagen": "productos/mandioca.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/mandioca.svg",
+    "texto_alternativo": "Raíz de mandioca",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "zapallo",
     "nombre": "Zapallo",
     "categoria": "Verdulería",
     "precio_uyu": 55,
-    "archivo_imagen": "productos/zapallo.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/zapallo.svg",
+    "texto_alternativo": "Zapallo con sus gajos marcados",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "batata",
     "nombre": "Batata",
     "categoria": "Verdulería",
     "precio_uyu": 55,
-    "archivo_imagen": "productos/batata.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/batata.svg",
+    "texto_alternativo": "Batata de piel morada",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "manzana",
     "nombre": "Manzana",
     "categoria": "Verdulería",
     "precio_uyu": 95,
-    "archivo_imagen": "productos/manzana.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/manzana.svg",
+    "texto_alternativo": "Manzana roja con una hoja",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "banana",
     "nombre": "Banana",
     "categoria": "Verdulería",
     "precio_uyu": 65,
-    "archivo_imagen": "productos/banana.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/banana.svg",
+    "texto_alternativo": "Banana madura",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "naranja",
     "nombre": "Naranja",
     "categoria": "Verdulería",
     "precio_uyu": 55,
-    "archivo_imagen": "productos/naranja.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/naranja.svg",
+    "texto_alternativo": "Naranja con los gajos marcados",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "pera",
     "nombre": "Pera",
     "categoria": "Verdulería",
     "precio_uyu": 95,
-    "archivo_imagen": "productos/pera.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/pera.svg",
+    "texto_alternativo": "Pera verde con una hoja",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "jabon-de-tocador",
     "nombre": "Jabón de tocador",
     "categoria": "Perfumería",
     "precio_uyu": 45,
-    "archivo_imagen": "productos/jabon-de-tocador.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/jabon-de-tocador.svg",
+    "texto_alternativo": "Jabón con espuma",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "shampoo",
     "nombre": "Shampoo",
     "categoria": "Perfumería",
     "precio_uyu": 170,
-    "archivo_imagen": "productos/shampoo.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/shampoo.svg",
+    "texto_alternativo": "Botella de shampoo",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "acondicionador",
     "nombre": "Acondicionador",
     "categoria": "Perfumería",
     "precio_uyu": 170,
-    "archivo_imagen": "productos/acondicionador.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/acondicionador.svg",
+    "texto_alternativo": "Botella de acondicionador",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "crema-dental",
     "nombre": "Crema dental",
     "categoria": "Perfumería",
     "precio_uyu": 90,
-    "archivo_imagen": "productos/crema-dental.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/crema-dental.svg",
+    "texto_alternativo": "Pomo de crema dental",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "enjuague-bucal",
     "nombre": "Enjuague bucal",
     "categoria": "Perfumería",
     "precio_uyu": 130,
-    "archivo_imagen": "productos/enjuague-bucal.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/enjuague-bucal.svg",
+    "texto_alternativo": "Botella de enjuague bucal",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "cepillo-de-dientes",
     "nombre": "Cepillo de dientes",
     "categoria": "Perfumería",
     "precio_uyu": 85,
-    "archivo_imagen": "productos/cepillo-de-dientes.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/cepillo-de-dientes.svg",
+    "texto_alternativo": "Cepillo de dientes con las cerdas hacia arriba",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "desodorante",
     "nombre": "Desodorante",
     "categoria": "Perfumería",
     "precio_uyu": 140,
-    "archivo_imagen": "productos/desodorante.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/desodorante.svg",
+    "texto_alternativo": "Desodorante en aerosol",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "crema-corporal",
     "nombre": "Crema corporal",
     "categoria": "Perfumería",
     "precio_uyu": 160,
-    "archivo_imagen": "productos/crema-corporal.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/crema-corporal.svg",
+    "texto_alternativo": "Pote de crema corporal",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "toallitas-femeninas",
     "nombre": "Toallitas femeninas",
     "categoria": "Perfumería",
     "precio_uyu": 130,
-    "archivo_imagen": "productos/toallitas-femeninas.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/toallitas-femeninas.svg",
+    "texto_alternativo": "Paquete de toallitas femeninas",
+    "fuente": "ilustracion-propia"
   },
   {
     "id": "panales",
     "nombre": "Pañales",
     "categoria": "Perfumería",
     "precio_uyu": 420,
-    "archivo_imagen": "productos/panales.jpg",
-    "fuente": "referencia"
+    "archivo_imagen": "productos/panales.svg",
+    "texto_alternativo": "Paquete de pañales",
+    "fuente": "ilustracion-propia"
   }
 ]

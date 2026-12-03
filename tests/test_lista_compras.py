@@ -55,12 +55,13 @@ class ListaComprasTest(unittest.TestCase):
         p.reload()
         self.assertEqual(p.locator('#shopping-list .item-photo').get_attribute('src'), image)
 
-    def test_catalogo_local_tiene_los_91_genericos_y_ninguna_tarjeta_sin_dibujo(self):
+    def test_catalogo_local_tiene_los_91_genericos_y_cada_tarjeta_su_dibujo(self):
         """El catálogo genérico (91 productos, una entrada por cosa que se compra).
 
-        Reemplaza al test de las 33 fotos de marca: los productos nuevos todavía
-        no tienen imagen, así que lo que se exige ya no es que la foto cargue,
-        sino que NINGUNA tarjeta quede como hueco o imagen rota.
+        Antes esto sólo exigía que ninguna tarjeta quedara como hueco, porque
+        los productos genéricos todavía no tenían imagen. Ahora la tienen: se
+        exige que las 91 ilustraciones CARGUEN, y además que debajo siga
+        estando el ícono de la categoría como red por si alguna falta.
         """
         p = self.page
         self.assertEqual(p.locator('#catalog-list [data-product-id]').count(), 91)
@@ -71,25 +72,29 @@ class ListaComprasTest(unittest.TestCase):
             sorted(x['id'] for x in catalogo),
             sorted(p.evaluate("[...document.querySelectorAll('#catalog-list [data-product-id]')].map(n => n.dataset.productId)")),
         )
+        p.wait_for_function(
+            "[...document.querySelectorAll('.product-photo img')].every(i => i.complete)")
         estado = p.evaluate("""() => {
             const cajas = [...document.querySelectorAll('.product-photo')];
-            let rotas = 0, huecos = 0, conDibujo = 0;
+            let rotas = 0, huecos = 0, conDibujo = 0, conFoto = 0;
             for (const caja of cajas) {
                 const img = caja.querySelector('img');
                 const icono = caja.querySelector('.photo-icon svg');
                 const visible = img && getComputedStyle(img).display !== 'none';
                 const cargada = img && img.complete && img.naturalWidth > 0;
                 if (img && img.complete && !cargada && visible) rotas++;
+                if (cargada && visible) conFoto++;
                 const iconoVisible = icono && icono.getBoundingClientRect().width > 0;
                 if (iconoVisible) conDibujo++;
                 if (!(cargada && visible) && !iconoVisible) huecos++;
             }
-            return {total: cajas.length, rotas, huecos, conDibujo};
+            return {total: cajas.length, rotas, huecos, conDibujo, conFoto};
         }""")
         self.assertEqual(estado['total'], 91)
         self.assertEqual(estado['rotas'], 0, 'ninguna imagen rota a la vista')
         self.assertEqual(estado['huecos'], 0, 'ninguna tarjeta sin foto ni ícono')
-        self.assertEqual(estado['conDibujo'], 91, 'cada tarjeta sin foto muestra el ícono de su categoría')
+        self.assertEqual(estado['conFoto'], 91, 'cada producto muestra su ilustración')
+        self.assertEqual(estado['conDibujo'], 91, 'el ícono de categoría sigue debajo de red')
 
     def test_cada_categoria_tiene_su_propio_icono(self):
         p = self.page
