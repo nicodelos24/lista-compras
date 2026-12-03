@@ -75,13 +75,27 @@ class MobileReviewTest(unittest.TestCase):
         self.assertTrue(p.evaluate("document.activeElement.hasAttribute('data-bought')"))
 
     def test_objetivos_tactiles_miden_al_menos_44(self):
+        """El objetivo táctil incluye el área del ::before si la tiene: el + del
+        catálogo móvil se ve chico (30 px, para no tapar la ilustración) pero su
+        zona de toque son los 44 px expandidos por el ::before."""
         p = self.page
         p.set_viewport_size({'width': 360, 'height': 800})
         p.locator('[data-add="yerba"]').click()
         p.wait_for_function("document.querySelector('.add-btn').getAnimations().length === 0")
-        for selector in ('.add-btn', '.check-wrap', '.remove-btn', '.photo-btn'):
+        objetivos = p.evaluate("""() => {
+            const objetivo = (el) => {
+                const r = el.getBoundingClientRect();
+                const cs = getComputedStyle(el, '::before');
+                if (cs.content === 'none' || cs.content === 'normal' || !cs.content) return r;
+                const inset = Math.abs(parseFloat(cs.inset) || 0);
+                return {width: r.width + 2 * inset, height: r.height + 2 * inset};
+            };
+            const fuera = (sel) => objetivo(document.querySelector(sel));
+            return Object.fromEntries(['.add-btn', '.check-wrap', '.remove-btn', '.photo-btn']
+                .map(sel => [sel, fuera(sel)]));
+        }""")
+        for selector, box in objetivos.items():
             with self.subTest(selector=selector):
-                box = p.locator(selector).first.bounding_box()
                 self.assertGreaterEqual(box['width'], 44, selector)
                 self.assertGreaterEqual(box['height'], 44, selector)
 
