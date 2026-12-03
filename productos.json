@@ -1,858 +1,730 @@
 [
   {
-    "id": "yerba-canarias-1-kg",
-    "nombre": "Yerba CANARIAS 1 kg",
-    "categoria": "Yerba y mate",
-    "precio_uyu": 188,
-    "archivo_imagen": "productos/yerba-canarias-1-kg.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "yerba-sara-1-kg",
-    "nombre": "Yerba SARA 1 kg",
-    "categoria": "Yerba y mate",
-    "precio_uyu": 169,
-    "archivo_imagen": "productos/yerba-sara-1-kg.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "yerba-la-selva-para-nerviosos-1-kg",
-    "nombre": "Yerba LA SELVA para nerviosos 1 kg",
-    "categoria": "Yerba y mate",
-    "precio_uyu": 225,
-    "archivo_imagen": "productos/yerba-la-selva-para-nerviosos-1-kg.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "yerba-sara-compuesta-1-kg",
-    "nombre": "Yerba SARA compuesta 1 kg",
-    "categoria": "Yerba y mate",
-    "precio_uyu": 230,
-    "archivo_imagen": "productos/yerba-sara-compuesta-1-kg.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "yerba-canarias-serena-1-kg",
-    "nombre": "Yerba CANARIAS serena 1 kg",
-    "categoria": "Yerba y mate",
-    "precio_uyu": 221,
-    "archivo_imagen": "productos/yerba-canarias-serena-1-kg.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "alfajor-triple-punta-ballena-60-g",
-    "nombre": "Alfajor triple PUNTA BALLENA 60 g",
-    "categoria": "Galletitas y alfajores",
-    "precio_uyu": 49,
-    "archivo_imagen": "productos/alfajor-triple-punta-ballena-60-g.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "alfajor-punta-ballena-super-choco-80-g",
-    "nombre": "Alfajor PUNTA BALLENA súper choco 80 g",
-    "categoria": "Galletitas y alfajores",
-    "precio_uyu": 69,
-    "archivo_imagen": "productos/alfajor-punta-ballena-super-choco-80-g.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "alfajor-black-portezuelo-extra-dulce-de-leche-55-g",
-    "nombre": "Alfajor Black PORTEZUELO extra dulce de leche 55 g",
-    "categoria": "Galletitas y alfajores",
-    "precio_uyu": 49,
-    "archivo_imagen": "productos/alfajor-black-portezuelo-extra-dulce-de-leche-55-g.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "galletitas-rellenas-portezuelo-chocolate-110-g",
-    "nombre": "Galletitas Rellenas PORTEZUELO Chocolate 110 g",
-    "categoria": "Galletitas y alfajores",
-    "precio_uyu": 30,
-    "archivo_imagen": "productos/galletitas-rellenas-portezuelo-chocolate-110-g.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "galletitas-surtidas-portezuelo-400-g",
-    "nombre": "Galletitas Surtidas Portezuelo 400 g",
-    "categoria": "Galletitas y alfajores",
-    "precio_uyu": 188,
-    "archivo_imagen": "productos/galletitas-surtidas-portezuelo-400-g.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "leche-entera-conaprole-larga-vida-1-l",
-    "nombre": "Leche entera CONAPROLE larga vida 1 L",
-    "categoria": "Lácteos",
-    "precio_uyu": 78,
-    "archivo_imagen": "productos/leche-entera-conaprole-larga-vida-1-l.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "manteca-conaprole-200-g",
-    "nombre": "Manteca CONAPROLE 200 g",
-    "categoria": "Lácteos",
-    "precio_uyu": 107,
-    "archivo_imagen": "productos/manteca-conaprole-200-g.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "queso-crema-conacrem-conaprole-370-g",
-    "nombre": "Queso crema Conacrem CONAPROLE 370 g",
-    "categoria": "Lácteos",
-    "precio_uyu": 189,
-    "archivo_imagen": "productos/queso-crema-conacrem-conaprole-370-g.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "queso-rallado-sbrinz-fino-conaprole-200-g",
-    "nombre": "Queso Rallado Sbrinz Fino CONAPROLE 200 g",
-    "categoria": "Lácteos",
-    "precio_uyu": 253,
-    "archivo_imagen": "productos/queso-rallado-sbrinz-fino-conaprole-200-g.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "yogur-conaprole-integral-500-g",
-    "nombre": "Yogur CONAPROLE Integral 500 g",
-    "categoria": "Lácteos",
-    "precio_uyu": 88,
-    "archivo_imagen": "productos/yogur-conaprole-integral-500-g.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "yogur-griego-conaprole-natural-sin-endulzar-170-g",
-    "nombre": "Yogur Griego CONAPROLE Natural sin endulzar 170 g",
-    "categoria": "Lácteos",
-    "precio_uyu": 48,
-    "archivo_imagen": "productos/yogur-griego-conaprole-natural-sin-endulzar-170-g.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "dulce-de-leche-conaprole-500-g",
-    "nombre": "Dulce de leche CONAPROLE 500 g",
-    "categoria": "Lácteos",
-    "precio_uyu": 135,
-    "archivo_imagen": "productos/dulce-de-leche-conaprole-500-g.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "jabon-en-polvo-nevex-matic-800-g",
-    "nombre": "Jabón en Polvo NEVEX Matic 800 g",
-    "categoria": "Limpieza",
-    "precio_uyu": 199,
-    "archivo_imagen": "productos/jabon-en-polvo-nevex-matic-800-g.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "detergente-cristalino-nevex-clasico-1-25-l",
-    "nombre": "Detergente cristalino NEVEX clásico 1.25 L",
-    "categoria": "Limpieza",
-    "precio_uyu": 132,
-    "archivo_imagen": "productos/detergente-cristalino-nevex-clasico-1-25-l.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "limpiador-procenex-3-en-1-marina-900-ml",
-    "nombre": "Limpiador PROCENEX 3 en 1 Marina 900 ml",
-    "categoria": "Limpieza",
-    "precio_uyu": 98,
-    "archivo_imagen": "productos/limpiador-procenex-3-en-1-marina-900-ml.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "agua-lavandina-en-gel-solucion-cristal-1-l",
-    "nombre": "Agua lavandina en gel solución CRISTAL 1 L",
-    "categoria": "Limpieza",
-    "precio_uyu": 152,
-    "archivo_imagen": "productos/agua-lavandina-en-gel-solucion-cristal-1-l.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "arroz-blanco-saman-1-kg",
-    "nombre": "Arroz blanco SAMAN 1 kg",
+    "id": "arroz",
+    "nombre": "Arroz",
     "categoria": "Almacén",
     "precio_uyu": 75,
-    "archivo_imagen": "productos/arroz-blanco-saman-1-kg.jpg",
-    "fuente": "disco.com.uy"
+    "archivo_imagen": "productos/arroz.jpg",
+    "fuente": "referencia"
   },
   {
-    "id": "arroz-integral-saman-1-kg",
-    "nombre": "Arroz Integral SAMAN 1 kg",
-    "categoria": "Almacén",
-    "precio_uyu": 112,
-    "archivo_imagen": "productos/arroz-integral-saman-1-kg.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "aceite-girasol-optimo-maiz-900-ml",
-    "nombre": "Aceite girasol ÓPTIMO maíz 900 ml",
-    "categoria": "Almacén",
-    "precio_uyu": 111,
-    "archivo_imagen": "productos/aceite-girasol-optimo-maiz-900-ml.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "azucar-blanca-bella-union-1-kg",
-    "nombre": "Azúcar blanca BELLA UNIÓN 1 kg",
-    "categoria": "Almacén",
-    "precio_uyu": 52,
-    "archivo_imagen": "productos/azucar-blanca-bella-union-1-kg.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "fideos-las-acacias-spaghetti-500-g",
-    "nombre": "Fideos LAS ACACIAS Spaghetti 500 g",
+    "id": "fideos",
+    "nombre": "Fideos",
     "categoria": "Almacén",
     "precio_uyu": 65,
-    "archivo_imagen": "productos/fideos-las-acacias-spaghetti-500-g.jpg",
-    "fuente": "disco.com.uy"
+    "archivo_imagen": "productos/fideos.jpg",
+    "fuente": "referencia"
   },
   {
-    "id": "fideos-las-acacias-monas-500-g",
-    "nombre": "Fideos LAS ACACIAS Moñas 500 g",
+    "id": "polenta",
+    "nombre": "Polenta",
     "categoria": "Almacén",
-    "precio_uyu": 65,
-    "archivo_imagen": "productos/fideos-las-acacias-monas-500-g.jpg",
-    "fuente": "disco.com.uy"
+    "precio_uyu": 45,
+    "archivo_imagen": "productos/polenta.jpg",
+    "fuente": "referencia"
   },
   {
-    "id": "cappuccino-instantaneo-light-la-virginia-100-g",
-    "nombre": "Cappuccino instantáneo light LA VIRGINIA 100 g",
+    "id": "harina",
+    "nombre": "Harina",
     "categoria": "Almacén",
-    "precio_uyu": 235,
-    "archivo_imagen": "productos/cappuccino-instantaneo-light-la-virginia-100-g.jpg",
-    "fuente": "disco.com.uy"
+    "precio_uyu": 60,
+    "archivo_imagen": "productos/harina.jpg",
+    "fuente": "referencia"
   },
   {
-    "id": "refresco-paso-de-los-toros-pomelo-1-5-l",
-    "nombre": "Refresco PASO DE LOS TOROS Pomelo 1.5 L",
-    "categoria": "Bebidas",
-    "precio_uyu": 148,
-    "archivo_imagen": "productos/refresco-paso-de-los-toros-pomelo-1-5-l.jpg",
-    "fuente": "disco.com.uy"
+    "id": "pan",
+    "nombre": "Pan",
+    "categoria": "Almacén",
+    "precio_uyu": 50,
+    "archivo_imagen": "productos/pan.jpg",
+    "fuente": "referencia"
   },
   {
-    "id": "agua-salus-sin-gas-2-25-l",
-    "nombre": "Agua SALUS sin gas 2.25 L",
-    "categoria": "Bebidas",
-    "precio_uyu": 82,
-    "archivo_imagen": "productos/agua-salus-sin-gas-2-25-l.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "agua-salus-con-gas-1-5-l",
-    "nombre": "Agua SALUS con gas 1.5 L",
-    "categoria": "Bebidas",
-    "precio_uyu": 79,
-    "archivo_imagen": "productos/agua-salus-con-gas-1-5-l.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "agua-salus-frutte-pomelo-1-5-l",
-    "nombre": "Agua SALUS frutte pomelo 1.5 L",
-    "categoria": "Bebidas",
-    "precio_uyu": 118,
-    "archivo_imagen": "productos/agua-salus-frutte-pomelo-1-5-l.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "alfajor-chocolate-marley-70-g",
-    "nombre": "Alfajor Chocolate Marley 70 G",
-    "categoria": "Galletitas y alfajores",
+    "id": "aceite-girasol",
+    "nombre": "Aceite girasol",
+    "categoria": "Almacén",
     "precio_uyu": 110,
-    "archivo_imagen": "productos/alfajor-chocolate-marley-70-g.jpg",
-    "fuente": "tata.com.uy"
+    "archivo_imagen": "productos/aceite-girasol.jpg",
+    "fuente": "referencia"
   },
   {
-    "id": "yerba-baldo-1-kg",
-    "nombre": "Yerba BALDO 1 kg",
-    "categoria": "Yerba y mate",
-    "precio_uyu": 196,
-    "archivo_imagen": "productos/yerba-baldo-1-kg.jpg",
-    "fuente": "disco.com.uy"
+    "id": "aceite-de-oliva",
+    "nombre": "Aceite de oliva",
+    "categoria": "Almacén",
+    "precio_uyu": 280,
+    "archivo_imagen": "productos/aceite-de-oliva.jpg",
+    "fuente": "referencia"
   },
   {
-    "id": "yerba-sara-suave-1-kg",
-    "nombre": "Yerba SARA Suave 1 kg",
-    "categoria": "Yerba y mate",
-    "precio_uyu": 169,
-    "archivo_imagen": "productos/yerba-sara-suave-1-kg.jpg",
-    "fuente": "disco.com.uy"
+    "id": "azucar",
+    "nombre": "Azúcar",
+    "categoria": "Almacén",
+    "precio_uyu": 55,
+    "archivo_imagen": "productos/azucar.jpg",
+    "fuente": "referencia"
   },
   {
-    "id": "yerba-la-selva-compuesta-500-g",
-    "nombre": "Yerba LA SELVA compuesta 500 g",
-    "categoria": "Yerba y mate",
-    "precio_uyu": 122,
-    "archivo_imagen": "productos/yerba-la-selva-compuesta-500-g.jpg",
-    "fuente": "disco.com.uy"
+    "id": "sal",
+    "nombre": "Sal",
+    "categoria": "Almacén",
+    "precio_uyu": 25,
+    "archivo_imagen": "productos/sal.jpg",
+    "fuente": "referencia"
   },
   {
-    "id": "yerba-la-selva-para-hepaticos-1-kg",
-    "nombre": "Yerba LA SELVA para hepáticos 1 kg",
-    "categoria": "Yerba y mate",
-    "precio_uyu": 225,
-    "archivo_imagen": "productos/yerba-la-selva-para-hepaticos-1-kg.jpg",
-    "fuente": "disco.com.uy"
+    "id": "cafe",
+    "nombre": "Café",
+    "categoria": "Almacén",
+    "precio_uyu": 230,
+    "archivo_imagen": "productos/cafe.jpg",
+    "fuente": "referencia"
   },
   {
-    "id": "yerba-sara-coco-500-g",
-    "nombre": "Yerba SARA Coco 500 g",
-    "categoria": "Yerba y mate",
-    "precio_uyu": 121,
-    "archivo_imagen": "productos/yerba-sara-coco-500-g.jpg",
-    "fuente": "disco.com.uy"
+    "id": "te",
+    "nombre": "Té",
+    "categoria": "Almacén",
+    "precio_uyu": 95,
+    "archivo_imagen": "productos/te.jpg",
+    "fuente": "referencia"
   },
   {
-    "id": "yerba-cabral-silueta-ideal-1-kg",
-    "nombre": "Yerba CABRAL Silueta Ideal 1 kg",
-    "categoria": "Yerba y mate",
-    "precio_uyu": 189,
-    "archivo_imagen": "productos/yerba-cabral-silueta-ideal-1-kg.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "yerba-cabral-suave-1-kg",
-    "nombre": "Yerba CABRAL Suave 1 kg",
-    "categoria": "Yerba y mate",
-    "precio_uyu": 155,
-    "archivo_imagen": "productos/yerba-cabral-suave-1-kg.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "yerba-canarias-suave-1-kg",
-    "nombre": "Yerba CANARIAS Suave 1 kg",
-    "categoria": "Yerba y mate",
-    "precio_uyu": 194,
-    "archivo_imagen": "productos/yerba-canarias-suave-1-kg.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "yerba-canarias-te-verde-y-jengibre-1-kg",
-    "nombre": "Yerba CANARIAS té verde y jengibre 1 kg",
-    "categoria": "Yerba y mate",
-    "precio_uyu": 218,
-    "archivo_imagen": "productos/yerba-canarias-te-verde-y-jengibre-1-kg.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "yerba-armino-suave-200-g",
-    "nombre": "Yerba ARMIÑO Suave 200 g",
-    "categoria": "Yerba y mate",
-    "precio_uyu": 40,
-    "archivo_imagen": "productos/yerba-armino-suave-200-g.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "alfajor-suprise-negro-punta-ballena-60-g",
-    "nombre": "Alfajor Suprise Negro PUNTA BALLENA 60 g",
-    "categoria": "Galletitas y alfajores",
-    "precio_uyu": 76,
-    "archivo_imagen": "productos/alfajor-suprise-negro-punta-ballena-60-g.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "alfajor-arrolate-dulce-de-leche-punta-ballena-24-g",
-    "nombre": "Alfajor arrolate dulce de leche PUNTA BALLENA 24 g",
-    "categoria": "Galletitas y alfajores",
-    "precio_uyu": 76,
-    "archivo_imagen": "productos/alfajor-arrolate-dulce-de-leche-punta-ballena-24-g.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "alfajor-top-punta-ballena-50-g",
-    "nombre": "Alfajor Top PUNTA BALLENA 50 g",
-    "categoria": "Galletitas y alfajores",
-    "precio_uyu": 53,
-    "archivo_imagen": "productos/alfajor-top-punta-ballena-50-g.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "alfajor-clasico-nieve-punta-ballena-35-g",
-    "nombre": "Alfajor clásico nieve PUNTA BALLENA 35 g",
-    "categoria": "Galletitas y alfajores",
-    "precio_uyu": 45,
-    "archivo_imagen": "productos/alfajor-clasico-nieve-punta-ballena-35-g.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "alfajor-punta-ballena-super-choco-blanco-80-g",
-    "nombre": "Alfajor PUNTA BALLENA súper choco blanco 80 g",
-    "categoria": "Galletitas y alfajores",
-    "precio_uyu": 69,
-    "archivo_imagen": "productos/alfajor-punta-ballena-super-choco-blanco-80-g.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "alfajor-punta-ballena-i-like-chocolate-55-g",
-    "nombre": "Alfajor PUNTA BALLENA i LIKE Chocolate 55 g",
-    "categoria": "Galletitas y alfajores",
-    "precio_uyu": 61,
-    "archivo_imagen": "productos/alfajor-punta-ballena-i-like-chocolate-55-g.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "galletita-rellena-portezuelo-dulce-de-leche-110-g",
-    "nombre": "Galletita Rellena PORTEZUELO Dulce de Leche 110 g",
-    "categoria": "Galletitas y alfajores",
-    "precio_uyu": 30,
-    "archivo_imagen": "productos/galletita-rellena-portezuelo-dulce-de-leche-110-g.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "galletita-con-chips-banadas-portezuelo-160-g",
-    "nombre": "Galletita con Chips Bañadas PORTEZUELO 160 g",
-    "categoria": "Galletitas y alfajores",
-    "precio_uyu": 107,
-    "archivo_imagen": "productos/galletita-con-chips-banadas-portezuelo-160-g.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "galletita-solar-famosa-195-g",
-    "nombre": "Galletita SOLAR Famosa 195 g",
-    "categoria": "Galletitas y alfajores",
-    "precio_uyu": 89,
-    "archivo_imagen": "productos/galletita-solar-famosa-195-g.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "galletitas-lulu-famosa-rellenas-de-frutilla-115-g",
-    "nombre": "Galletitas LULU Famosa Rellenas de Frutilla 115 g",
-    "categoria": "Galletitas y alfajores",
-    "precio_uyu": 70,
-    "archivo_imagen": "productos/galletitas-lulu-famosa-rellenas-de-frutilla-115-g.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "galletita-maria-famosa-300-g",
-    "nombre": "Galletita María FAMOSA 300 g",
-    "categoria": "Galletitas y alfajores",
-    "precio_uyu": 149,
-    "archivo_imagen": "productos/galletita-maria-famosa-300-g.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "galletitas-lulu-famosa-rellena-chantilly-115-g",
-    "nombre": "Galletitas LULU Famosa Rellena Chantilly 115 g",
-    "categoria": "Galletitas y alfajores",
-    "precio_uyu": 70,
-    "archivo_imagen": "productos/galletitas-lulu-famosa-rellena-chantilly-115-g.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "waffle-sensacion-famosa-x-180-g",
-    "nombre": "Waffle SENSACIÓN Famosa x 180 g",
-    "categoria": "Galletitas y alfajores",
-    "precio_uyu": 99,
-    "archivo_imagen": "productos/waffle-sensacion-famosa-x-180-g.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "obleas-chocolate-bridge-el-trigal",
-    "nombre": "Obleas chocolate bridge EL TRIGAL",
-    "categoria": "Galletitas y alfajores",
-    "precio_uyu": 143,
-    "archivo_imagen": "productos/obleas-chocolate-bridge-el-trigal.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "alfajor-sierras-de-minas-de-nieve-60-g",
-    "nombre": "Alfajor SIERRAS DE MINAS de nieve 60 g",
-    "categoria": "Galletitas y alfajores",
-    "precio_uyu": 102,
-    "archivo_imagen": "productos/alfajor-sierras-de-minas-de-nieve-60-g.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "alfajor-de-chocolate-conaprole-x-3-unidades-180-g",
-    "nombre": "Alfajor de chocolate CONAPROLE x 3 unidades 180 g",
-    "categoria": "Galletitas y alfajores",
-    "precio_uyu": 173,
-    "archivo_imagen": "productos/alfajor-de-chocolate-conaprole-x-3-unidades-180-g.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "leche-descremada-conaprole-larga-vida-1-l",
-    "nombre": "Leche descremada CONAPROLE larga vida 1 L",
-    "categoria": "Lácteos",
-    "precio_uyu": 78,
-    "archivo_imagen": "productos/leche-descremada-conaprole-larga-vida-1-l.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "leche-ultra-conaprole-entera-1-l",
-    "nombre": "Leche ultra CONAPROLE entera 1 L",
-    "categoria": "Lácteos",
-    "precio_uyu": 47,
-    "archivo_imagen": "productos/leche-ultra-conaprole-entera-1-l.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "leche-fresca-entera-conaprole-1-l",
-    "nombre": "Leche fresca entera CONAPROLE 1 L",
-    "categoria": "Lácteos",
-    "precio_uyu": 45,
-    "archivo_imagen": "productos/leche-fresca-entera-conaprole-1-l.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "leche-descremada-deslactosada-conaprole-1-l",
-    "nombre": "Leche Descremada Deslactosada CONAPROLE 1 L",
-    "categoria": "Lácteos",
-    "precio_uyu": 81,
-    "archivo_imagen": "productos/leche-descremada-deslactosada-conaprole-1-l.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "leche-chocolatada-colet-250-ml",
-    "nombre": "Leche chocolatada COLET 250 ml",
-    "categoria": "Lácteos",
-    "precio_uyu": 46,
-    "archivo_imagen": "productos/leche-chocolatada-colet-250-ml.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "manteca-conaprole-100-g",
-    "nombre": "Manteca CONAPROLE 100 g",
-    "categoria": "Lácteos",
-    "precio_uyu": 58,
-    "archivo_imagen": "productos/manteca-conaprole-100-g.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "yogur-conaprole-fondo-frutilla-180-cc",
-    "nombre": "Yogur CONAPROLE Fondo Frutilla 180 cc",
-    "categoria": "Lácteos",
-    "precio_uyu": 73,
-    "archivo_imagen": "productos/yogur-conaprole-fondo-frutilla-180-cc.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "yogur-vital-biotransit-frutilla-light-1-2-kg",
-    "nombre": "Yogur VITAL + Biotransit Frutilla Light 1.2 kg",
-    "categoria": "Lácteos",
-    "precio_uyu": 127,
-    "archivo_imagen": "productos/yogur-vital-biotransit-frutilla-light-1-2-kg.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "yogur-bebible-durazno-conaprole-conamigos-185-g",
-    "nombre": "Yogur Bebible Durazno CONAPROLE Conamigos 185 g",
-    "categoria": "Lácteos",
-    "precio_uyu": 54,
-    "archivo_imagen": "productos/yogur-bebible-durazno-conaprole-conamigos-185-g.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "dulce-de-leche-conaprole-970-g",
-    "nombre": "Dulce de leche CONAPROLE 970 g",
-    "categoria": "Lácteos",
-    "precio_uyu": 302,
-    "archivo_imagen": "productos/dulce-de-leche-conaprole-970-g.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "dulce-de-leche-conaprole-250-g",
-    "nombre": "Dulce de leche CONAPROLE 250 g",
-    "categoria": "Lácteos",
-    "precio_uyu": 89,
-    "archivo_imagen": "productos/dulce-de-leche-conaprole-250-g.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "leche-ultra-conaprole-deslactosada-descremada-1-l",
-    "nombre": "Leche ultra CONAPROLE deslactosada descremada 1 L",
-    "categoria": "Lácteos",
-    "precio_uyu": 69,
-    "archivo_imagen": "productos/leche-ultra-conaprole-deslactosada-descremada-1-l.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "yogur-griego-conaprole-natural-170-g",
-    "nombre": "Yogur Griego CONAPROLE Natural 170 g",
-    "categoria": "Lácteos",
-    "precio_uyu": 48,
-    "archivo_imagen": "productos/yogur-griego-conaprole-natural-170-g.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "queso-magro-farming-fetas-200-g",
-    "nombre": "Queso magro FARMING fetas 200 g",
-    "categoria": "Lácteos",
-    "precio_uyu": 199,
-    "archivo_imagen": "productos/queso-magro-farming-fetas-200-g.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "detergente-cristalino-nevex-poder-natural-1-25-l",
-    "nombre": "Detergente Cristalino Nevex Poder Natural 1,25 L",
-    "categoria": "Limpieza",
+    "id": "miel",
+    "nombre": "Miel",
+    "categoria": "Almacén",
     "precio_uyu": 140,
-    "archivo_imagen": "productos/detergente-cristalino-nevex-poder-natural-1-25-l.jpg",
-    "fuente": "disco.com.uy"
+    "archivo_imagen": "productos/miel.jpg",
+    "fuente": "referencia"
   },
   {
-    "id": "detergente-cristalino-nevex-limon-1-25-l",
-    "nombre": "Detergente cristalino NEVEX limón 1.25 L",
-    "categoria": "Limpieza",
-    "precio_uyu": 132,
-    "archivo_imagen": "productos/detergente-cristalino-nevex-limon-1-25-l.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "jabon-en-polvo-nevex-remueve-manchas-dificiles-800-g",
-    "nombre": "Jabón en Polvo NEVEX Remueve Manchas Difíciles 800 g",
-    "categoria": "Limpieza",
-    "precio_uyu": 199,
-    "archivo_imagen": "productos/jabon-en-polvo-nevex-remueve-manchas-dificiles-800-g.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "jabon-en-polvo-nevex-matic-remueve-manchas-dificiles-400-g",
-    "nombre": "Jabón en Polvo NEVEX Matic Remueve Manchas Difíciles 400 g",
-    "categoria": "Limpieza",
-    "precio_uyu": 104,
-    "archivo_imagen": "productos/jabon-en-polvo-nevex-matic-remueve-manchas-dificiles-400-g.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "detergente-en-polvo-nevex-matic-sol-3-kg",
-    "nombre": "Detergente en polvo NEVEX matic sol 3 kg",
-    "categoria": "Limpieza",
-    "precio_uyu": 449,
-    "archivo_imagen": "productos/detergente-en-polvo-nevex-matic-sol-3-kg.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "detergente-liquido-nevex-para-diluir-500-ml",
-    "nombre": "Detergente líquido NEVEX para diluir 500 ml",
-    "categoria": "Limpieza",
-    "precio_uyu": 330,
-    "archivo_imagen": "productos/detergente-liquido-nevex-para-diluir-500-ml.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "detergente-liquido-nevex-matic-doy-pack-800-ml",
-    "nombre": "Detergente líquido NEVEX Matic doy pack 800 ml",
-    "categoria": "Limpieza",
-    "precio_uyu": 142,
-    "archivo_imagen": "productos/detergente-liquido-nevex-matic-doy-pack-800-ml.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "jabon-liquido-nevex-matic-multiaccion-doy-pack-3-l",
-    "nombre": "Jabón Líquido Nevex Matic Multiacción doy pack 3 L",
-    "categoria": "Limpieza",
-    "precio_uyu": 400,
-    "archivo_imagen": "productos/jabon-liquido-nevex-matic-multiaccion-doy-pack-3-l.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "detergente-liquido-ropa-querubin-doy-pack-3-l",
-    "nombre": "Detergente líquido ropa QUERUBÍN doy pack 3 L",
-    "categoria": "Limpieza",
-    "precio_uyu": 451,
-    "archivo_imagen": "productos/detergente-liquido-ropa-querubin-doy-pack-3-l.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "deter-lavavajilla-cristal-ultra-640-cc",
-    "nombre": "Deter lavavajilla CRISTAL ultra 640 cc.",
-    "categoria": "Limpieza",
-    "precio_uyu": 181,
-    "archivo_imagen": "productos/deter-lavavajilla-cristal-ultra-640-cc.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "arroz-parboiled-saman-1-kg",
-    "nombre": "Arroz parboiled SAMAN 1 kg",
+    "id": "dulce-de-membrillo",
+    "nombre": "Dulce de membrillo",
     "categoria": "Almacén",
-    "precio_uyu": 84,
-    "archivo_imagen": "productos/arroz-parboiled-saman-1-kg.jpg",
-    "fuente": "disco.com.uy"
+    "precio_uyu": 100,
+    "archivo_imagen": "productos/dulce-de-membrillo.jpg",
+    "fuente": "referencia"
   },
   {
-    "id": "arroz-urumati-saman-aromatic-rice-1-kg",
-    "nombre": "Arroz urumati SAMAN Aromatic Rice 1 kg",
+    "id": "dulce-de-batata",
+    "nombre": "Dulce de batata",
     "categoria": "Almacén",
-    "precio_uyu": 165,
-    "archivo_imagen": "productos/arroz-urumati-saman-aromatic-rice-1-kg.jpg",
-    "fuente": "disco.com.uy"
+    "precio_uyu": 90,
+    "archivo_imagen": "productos/dulce-de-batata.jpg",
+    "fuente": "referencia"
   },
   {
-    "id": "aceite-optimo-altoleico-900-ml",
-    "nombre": "Aceite ÓPTIMO altoleico 900 ml",
+    "id": "lentejas",
+    "nombre": "Lentejas",
     "categoria": "Almacén",
-    "precio_uyu": 139,
-    "archivo_imagen": "productos/aceite-optimo-altoleico-900-ml.jpg",
-    "fuente": "disco.com.uy"
+    "precio_uyu": 70,
+    "archivo_imagen": "productos/lentejas.jpg",
+    "fuente": "referencia"
   },
   {
-    "id": "aceite-de-canola-optimo-900-cc",
-    "nombre": "Aceite de canola ÓPTIMO 900 cc",
+    "id": "porotos",
+    "nombre": "Porotos",
     "categoria": "Almacén",
-    "precio_uyu": 104,
-    "archivo_imagen": "productos/aceite-de-canola-optimo-900-cc.jpg",
-    "fuente": "disco.com.uy"
+    "precio_uyu": 85,
+    "archivo_imagen": "productos/porotos.jpg",
+    "fuente": "referencia"
   },
   {
-    "id": "aceite-girasol-optimo-maiz-1-5-l",
-    "nombre": "Aceite girasol ÓPTIMO maíz 1.5 L",
+    "id": "gofio",
+    "nombre": "Gofio",
     "categoria": "Almacén",
-    "precio_uyu": 165,
-    "archivo_imagen": "productos/aceite-girasol-optimo-maiz-1-5-l.jpg",
-    "fuente": "disco.com.uy"
+    "precio_uyu": 105,
+    "archivo_imagen": "productos/gofio.jpg",
+    "fuente": "referencia"
   },
   {
-    "id": "azucar-rubio-bella-union-500-g",
-    "nombre": "Azúcar rubio BELLA UNIÓN 500 g",
+    "id": "cacao",
+    "nombre": "Cacao",
     "categoria": "Almacén",
-    "precio_uyu": 75,
-    "archivo_imagen": "productos/azucar-rubio-bella-union-500-g.jpg",
-    "fuente": "disco.com.uy"
+    "precio_uyu": 170,
+    "archivo_imagen": "productos/cacao.jpg",
+    "fuente": "referencia"
   },
   {
-    "id": "azucar-blanca-azucarlito-nylon-1-kg",
-    "nombre": "Azúcar blanca AZUCARLITO nylon 1 kg",
+    "id": "pure-de-tomate",
+    "nombre": "Puré de tomate",
     "categoria": "Almacén",
-    "precio_uyu": 52,
-    "archivo_imagen": "productos/azucar-blanca-azucarlito-nylon-1-kg.jpg",
-    "fuente": "disco.com.uy"
+    "precio_uyu": 55,
+    "archivo_imagen": "productos/pure-de-tomate.jpg",
+    "fuente": "referencia"
   },
   {
-    "id": "azucar-rubio-azucarlito-500-g",
-    "nombre": "Azúcar rubio AZUCARLITO 500 g",
+    "id": "atun",
+    "nombre": "Atún",
     "categoria": "Almacén",
-    "precio_uyu": 76,
-    "archivo_imagen": "productos/azucar-rubio-azucarlito-500-g.jpg",
-    "fuente": "disco.com.uy"
+    "precio_uyu": 100,
+    "archivo_imagen": "productos/atun.jpg",
+    "fuente": "referencia"
   },
   {
-    "id": "azucar-impalpable-la-abundancia-500-g",
-    "nombre": "Azúcar impalpable LA ABUNDANCIA 500 g",
+    "id": "mayonesa",
+    "nombre": "Mayonesa",
     "categoria": "Almacén",
-    "precio_uyu": 117,
-    "archivo_imagen": "productos/azucar-impalpable-la-abundancia-500-g.jpg",
-    "fuente": "disco.com.uy"
+    "precio_uyu": 110,
+    "archivo_imagen": "productos/mayonesa.jpg",
+    "fuente": "referencia"
   },
   {
-    "id": "arroz-saborizado-monte-cudine-a-la-espanola-115-g",
-    "nombre": "Arroz saborizado MONTE CUDINE a la española 115 g",
+    "id": "ketchup",
+    "nombre": "Ketchup",
     "categoria": "Almacén",
-    "precio_uyu": 45,
-    "archivo_imagen": "productos/arroz-saborizado-monte-cudine-a-la-espanola-115-g.jpg",
-    "fuente": "disco.com.uy"
+    "precio_uyu": 95,
+    "archivo_imagen": "productos/ketchup.jpg",
+    "fuente": "referencia"
   },
   {
-    "id": "arroz-primavera-monte-cudine-115-g",
-    "nombre": "Arroz primavera MONTE CUDINE 115 g",
+    "id": "vinagre",
+    "nombre": "Vinagre",
     "categoria": "Almacén",
-    "precio_uyu": 45,
-    "archivo_imagen": "productos/arroz-primavera-monte-cudine-115-g.jpg",
-    "fuente": "disco.com.uy"
+    "precio_uyu": 50,
+    "archivo_imagen": "productos/vinagre.jpg",
+    "fuente": "referencia"
   },
   {
-    "id": "fideo-al-huevo-las-acacias-coditos-500-g",
-    "nombre": "Fideo al Huevo LAS ACACIAS Coditos 500 g",
-    "categoria": "Almacén",
-    "precio_uyu": 28,
-    "archivo_imagen": "productos/fideo-al-huevo-las-acacias-coditos-500-g.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "fideo-trigo-duro-las-acacias-organico-fusilli-500-g",
-    "nombre": "Fideo trigo duro LAS ACACIAS orgánico fusilli 500 g",
-    "categoria": "Almacén",
-    "precio_uyu": 93,
-    "archivo_imagen": "productos/fideo-trigo-duro-las-acacias-organico-fusilli-500-g.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "cappuccino-la-virginia-chocolate-mocha-125-g",
-    "nombre": "Cappuccino LA VIRGINIA Chocolate Mocha 125 g",
-    "categoria": "Almacén",
-    "precio_uyu": 257,
-    "archivo_imagen": "productos/cappuccino-la-virginia-chocolate-mocha-125-g.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "te-chai-la-virginia-20-sobres",
-    "nombre": "Té chai LA VIRGINIA 20 sobres",
-    "categoria": "Almacén",
-    "precio_uyu": 139,
-    "archivo_imagen": "productos/te-chai-la-virginia-20-sobres.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "gofio-la-abundancia-450-g",
-    "nombre": "Gofio LA ABUNDANCIA 450 g",
-    "categoria": "Almacén",
-    "precio_uyu": 106,
-    "archivo_imagen": "productos/gofio-la-abundancia-450-g.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "arroz-vidarroz-1-kg",
-    "nombre": "Arroz VIDARROZ 1 kg",
+    "id": "gelatina",
+    "nombre": "Gelatina",
     "categoria": "Almacén",
     "precio_uyu": 35,
-    "archivo_imagen": "productos/arroz-vidarroz-1-kg.jpg",
-    "fuente": "disco.com.uy"
+    "archivo_imagen": "productos/gelatina.jpg",
+    "fuente": "referencia"
   },
   {
-    "id": "arroz-patna-blue-patna-1-kg",
-    "nombre": "Arroz patna BLUE PATNA 1 kg",
+    "id": "salchichas",
+    "nombre": "Salchichas",
     "categoria": "Almacén",
-    "precio_uyu": 72,
-    "archivo_imagen": "productos/arroz-patna-blue-patna-1-kg.jpg",
-    "fuente": "disco.com.uy"
+    "precio_uyu": 130,
+    "archivo_imagen": "productos/salchichas.jpg",
+    "fuente": "referencia"
   },
   {
-    "id": "arroz-kansushi-saman-1kg",
-    "nombre": "Arroz kansushi SAMAN 1kg",
+    "id": "aceitunas",
+    "nombre": "Aceitunas",
     "categoria": "Almacén",
-    "precio_uyu": 156,
-    "archivo_imagen": "productos/arroz-kansushi-saman-1kg.jpg",
-    "fuente": "disco.com.uy"
+    "precio_uyu": 95,
+    "archivo_imagen": "productos/aceitunas.jpg",
+    "fuente": "referencia"
   },
   {
-    "id": "agua-salus-sin-gas-600-ml",
-    "nombre": "Agua SALUS sin gas 600 ml",
+    "id": "agua-sin-gas",
+    "nombre": "Agua sin gas",
     "categoria": "Bebidas",
-    "precio_uyu": 66,
-    "archivo_imagen": "productos/agua-salus-sin-gas-600-ml.jpg",
-    "fuente": "disco.com.uy"
+    "precio_uyu": 82,
+    "archivo_imagen": "productos/agua-sin-gas.jpg",
+    "fuente": "referencia"
   },
   {
-    "id": "agua-salus-bidon-6-25-l",
-    "nombre": "Agua SALUS bidón 6.25 L",
-    "categoria": "Bebidas",
-    "precio_uyu": 149,
-    "archivo_imagen": "productos/agua-salus-bidon-6-25-l.jpg",
-    "fuente": "disco.com.uy"
-  },
-  {
-    "id": "agua-salus-sin-gas-1-5-l",
-    "nombre": "Agua SALUS sin gas 1.5 L",
+    "id": "agua-con-gas",
+    "nombre": "Agua con gas",
     "categoria": "Bebidas",
     "precio_uyu": 79,
-    "archivo_imagen": "productos/agua-salus-sin-gas-1-5-l.jpg",
-    "fuente": "disco.com.uy"
+    "archivo_imagen": "productos/agua-con-gas.jpg",
+    "fuente": "referencia"
   },
   {
-    "id": "agua-salus-con-gas-1-l",
-    "nombre": "Agua SALUS con gas 1 L",
+    "id": "gaseosa",
+    "nombre": "Gaseosa",
     "categoria": "Bebidas",
-    "precio_uyu": 78,
-    "archivo_imagen": "productos/agua-salus-con-gas-1-l.jpg",
-    "fuente": "disco.com.uy"
+    "precio_uyu": 148,
+    "archivo_imagen": "productos/gaseosa.jpg",
+    "fuente": "referencia"
   },
   {
-    "id": "agua-salus-sin-gas-1-l",
-    "nombre": "Agua SALUS sin gas 1 L",
+    "id": "jugo-en-polvo",
+    "nombre": "Jugo en polvo",
     "categoria": "Bebidas",
-    "precio_uyu": 78,
-    "archivo_imagen": "productos/agua-salus-sin-gas-1-l.jpg",
-    "fuente": "disco.com.uy"
+    "precio_uyu": 35,
+    "archivo_imagen": "productos/jugo-en-polvo.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "jugo-saborizado",
+    "nombre": "Jugo saborizado",
+    "categoria": "Bebidas",
+    "precio_uyu": 118,
+    "archivo_imagen": "productos/jugo-saborizado.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "cerveza",
+    "nombre": "Cerveza",
+    "categoria": "Bebidas",
+    "precio_uyu": 90,
+    "archivo_imagen": "productos/cerveza.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "vino",
+    "nombre": "Vino",
+    "categoria": "Bebidas",
+    "precio_uyu": 220,
+    "archivo_imagen": "productos/vino.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "energizante",
+    "nombre": "Energizante",
+    "categoria": "Bebidas",
+    "precio_uyu": 85,
+    "archivo_imagen": "productos/energizante.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "alfajor",
+    "nombre": "Alfajor",
+    "categoria": "Galletitas y alfajores",
+    "precio_uyu": 65,
+    "archivo_imagen": "productos/alfajor.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "galletitas-rellenas",
+    "nombre": "Galletitas rellenas",
+    "categoria": "Galletitas y alfajores",
+    "precio_uyu": 30,
+    "archivo_imagen": "productos/galletitas-rellenas.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "galletitas-surtidas",
+    "nombre": "Galletitas surtidas",
+    "categoria": "Galletitas y alfajores",
+    "precio_uyu": 155,
+    "archivo_imagen": "productos/galletitas-surtidas.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "galletita-maria",
+    "nombre": "Galletita maría",
+    "categoria": "Galletitas y alfajores",
+    "precio_uyu": 90,
+    "archivo_imagen": "productos/galletita-maria.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "galletitas-banadas",
+    "nombre": "Galletitas bañadas",
+    "categoria": "Galletitas y alfajores",
+    "precio_uyu": 100,
+    "archivo_imagen": "productos/galletitas-banadas.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "bizcochos",
+    "nombre": "Bizcochos",
+    "categoria": "Galletitas y alfajores",
+    "precio_uyu": 60,
+    "archivo_imagen": "productos/bizcochos.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "tostadas",
+    "nombre": "Tostadas",
+    "categoria": "Galletitas y alfajores",
+    "precio_uyu": 85,
+    "archivo_imagen": "productos/tostadas.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "galletitas-de-agua",
+    "nombre": "Galletitas de agua",
+    "categoria": "Galletitas y alfajores",
+    "precio_uyu": 70,
+    "archivo_imagen": "productos/galletitas-de-agua.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "leche",
+    "nombre": "Leche",
+    "categoria": "Lácteos",
+    "precio_uyu": 65,
+    "archivo_imagen": "productos/leche.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "yogur",
+    "nombre": "Yogur",
+    "categoria": "Lácteos",
+    "precio_uyu": 90,
+    "archivo_imagen": "productos/yogur.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "queso",
+    "nombre": "Queso",
+    "categoria": "Lácteos",
+    "precio_uyu": 320,
+    "archivo_imagen": "productos/queso.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "queso-crema",
+    "nombre": "Queso crema",
+    "categoria": "Lácteos",
+    "precio_uyu": 190,
+    "archivo_imagen": "productos/queso-crema.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "queso-rallado",
+    "nombre": "Queso rallado",
+    "categoria": "Lácteos",
+    "precio_uyu": 250,
+    "archivo_imagen": "productos/queso-rallado.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "manteca",
+    "nombre": "Manteca",
+    "categoria": "Lácteos",
+    "precio_uyu": 107,
+    "archivo_imagen": "productos/manteca.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "dulce-de-leche",
+    "nombre": "Dulce de leche",
+    "categoria": "Lácteos",
+    "precio_uyu": 135,
+    "archivo_imagen": "productos/dulce-de-leche.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "crema-de-leche",
+    "nombre": "Crema de leche",
+    "categoria": "Lácteos",
+    "precio_uyu": 85,
+    "archivo_imagen": "productos/crema-de-leche.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "flan",
+    "nombre": "Flan",
+    "categoria": "Lácteos",
+    "precio_uyu": 70,
+    "archivo_imagen": "productos/flan.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "leche-chocolatada",
+    "nombre": "Leche chocolatada",
+    "categoria": "Lácteos",
+    "precio_uyu": 45,
+    "archivo_imagen": "productos/leche-chocolatada.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "detergente-ropa",
+    "nombre": "Detergente ropa",
+    "categoria": "Limpieza",
+    "precio_uyu": 135,
+    "archivo_imagen": "productos/detergente-ropa.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "jabon-en-polvo",
+    "nombre": "Jabón en polvo",
+    "categoria": "Limpieza",
+    "precio_uyu": 200,
+    "archivo_imagen": "productos/jabon-en-polvo.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "detergente-lavavajillas",
+    "nombre": "Detergente lavavajillas",
+    "categoria": "Limpieza",
+    "precio_uyu": 180,
+    "archivo_imagen": "productos/detergente-lavavajillas.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "lavandina",
+    "nombre": "Lavandina",
+    "categoria": "Limpieza",
+    "precio_uyu": 90,
+    "archivo_imagen": "productos/lavandina.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "limpiador",
+    "nombre": "Limpiador",
+    "categoria": "Limpieza",
+    "precio_uyu": 100,
+    "archivo_imagen": "productos/limpiador.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "quitagrasa",
+    "nombre": "Quitagrasa",
+    "categoria": "Limpieza",
+    "precio_uyu": 95,
+    "archivo_imagen": "productos/quitagrasa.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "papel-higienico",
+    "nombre": "Papel higiénico",
+    "categoria": "Limpieza",
+    "precio_uyu": 120,
+    "archivo_imagen": "productos/papel-higienico.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "papel-de-cocina",
+    "nombre": "Papel de cocina",
+    "categoria": "Limpieza",
+    "precio_uyu": 60,
+    "archivo_imagen": "productos/papel-de-cocina.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "bolsas-de-residuos",
+    "nombre": "Bolsas de residuos",
+    "categoria": "Limpieza",
+    "precio_uyu": 70,
+    "archivo_imagen": "productos/bolsas-de-residuos.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "desodorante-de-ambiente",
+    "nombre": "Desodorante de ambiente",
+    "categoria": "Limpieza",
+    "precio_uyu": 90,
+    "archivo_imagen": "productos/desodorante-de-ambiente.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "esponja",
+    "nombre": "Esponja",
+    "categoria": "Limpieza",
+    "precio_uyu": 45,
+    "archivo_imagen": "productos/esponja.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "papel-de-aluminio",
+    "nombre": "Papel de aluminio",
+    "categoria": "Limpieza",
+    "precio_uyu": 95,
+    "archivo_imagen": "productos/papel-de-aluminio.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "yerba",
+    "nombre": "Yerba",
+    "categoria": "Yerba y mate",
+    "precio_uyu": 210,
+    "archivo_imagen": "productos/yerba.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "mate",
+    "nombre": "Mate",
+    "categoria": "Yerba y mate",
+    "precio_uyu": 350,
+    "archivo_imagen": "productos/mate.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "bombilla",
+    "nombre": "Bombilla",
+    "categoria": "Yerba y mate",
+    "precio_uyu": 180,
+    "archivo_imagen": "productos/bombilla.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "termo",
+    "nombre": "Termo",
+    "categoria": "Yerba y mate",
+    "precio_uyu": 850,
+    "archivo_imagen": "productos/termo.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "bolso-matero",
+    "nombre": "Bolso matero",
+    "categoria": "Yerba y mate",
+    "precio_uyu": 280,
+    "archivo_imagen": "productos/bolso-matero.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "papa",
+    "nombre": "Papa",
+    "categoria": "Verdulería",
+    "precio_uyu": 40,
+    "archivo_imagen": "productos/papa.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "cebolla",
+    "nombre": "Cebolla",
+    "categoria": "Verdulería",
+    "precio_uyu": 50,
+    "archivo_imagen": "productos/cebolla.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "zanahoria",
+    "nombre": "Zanahoria",
+    "categoria": "Verdulería",
+    "precio_uyu": 45,
+    "archivo_imagen": "productos/zanahoria.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "tomate",
+    "nombre": "Tomate",
+    "categoria": "Verdulería",
+    "precio_uyu": 95,
+    "archivo_imagen": "productos/tomate.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "lechuga",
+    "nombre": "Lechuga",
+    "categoria": "Verdulería",
+    "precio_uyu": 55,
+    "archivo_imagen": "productos/lechuga.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "mandioca",
+    "nombre": "Mandioca",
+    "categoria": "Verdulería",
+    "precio_uyu": 65,
+    "archivo_imagen": "productos/mandioca.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "zapallo",
+    "nombre": "Zapallo",
+    "categoria": "Verdulería",
+    "precio_uyu": 55,
+    "archivo_imagen": "productos/zapallo.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "batata",
+    "nombre": "Batata",
+    "categoria": "Verdulería",
+    "precio_uyu": 55,
+    "archivo_imagen": "productos/batata.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "manzana",
+    "nombre": "Manzana",
+    "categoria": "Verdulería",
+    "precio_uyu": 95,
+    "archivo_imagen": "productos/manzana.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "banana",
+    "nombre": "Banana",
+    "categoria": "Verdulería",
+    "precio_uyu": 65,
+    "archivo_imagen": "productos/banana.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "naranja",
+    "nombre": "Naranja",
+    "categoria": "Verdulería",
+    "precio_uyu": 55,
+    "archivo_imagen": "productos/naranja.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "pera",
+    "nombre": "Pera",
+    "categoria": "Verdulería",
+    "precio_uyu": 95,
+    "archivo_imagen": "productos/pera.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "jabon-de-tocador",
+    "nombre": "Jabón de tocador",
+    "categoria": "Perfumería",
+    "precio_uyu": 45,
+    "archivo_imagen": "productos/jabon-de-tocador.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "shampoo",
+    "nombre": "Shampoo",
+    "categoria": "Perfumería",
+    "precio_uyu": 170,
+    "archivo_imagen": "productos/shampoo.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "acondicionador",
+    "nombre": "Acondicionador",
+    "categoria": "Perfumería",
+    "precio_uyu": 170,
+    "archivo_imagen": "productos/acondicionador.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "crema-dental",
+    "nombre": "Crema dental",
+    "categoria": "Perfumería",
+    "precio_uyu": 90,
+    "archivo_imagen": "productos/crema-dental.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "enjuague-bucal",
+    "nombre": "Enjuague bucal",
+    "categoria": "Perfumería",
+    "precio_uyu": 130,
+    "archivo_imagen": "productos/enjuague-bucal.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "cepillo-de-dientes",
+    "nombre": "Cepillo de dientes",
+    "categoria": "Perfumería",
+    "precio_uyu": 85,
+    "archivo_imagen": "productos/cepillo-de-dientes.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "desodorante",
+    "nombre": "Desodorante",
+    "categoria": "Perfumería",
+    "precio_uyu": 140,
+    "archivo_imagen": "productos/desodorante.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "crema-corporal",
+    "nombre": "Crema corporal",
+    "categoria": "Perfumería",
+    "precio_uyu": 160,
+    "archivo_imagen": "productos/crema-corporal.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "toallitas-femeninas",
+    "nombre": "Toallitas femeninas",
+    "categoria": "Perfumería",
+    "precio_uyu": 130,
+    "archivo_imagen": "productos/toallitas-femeninas.jpg",
+    "fuente": "referencia"
+  },
+  {
+    "id": "panales",
+    "nombre": "Pañales",
+    "categoria": "Perfumería",
+    "precio_uyu": 420,
+    "archivo_imagen": "productos/panales.jpg",
+    "fuente": "referencia"
   }
 ]

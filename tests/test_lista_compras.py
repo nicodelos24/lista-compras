@@ -1,4 +1,5 @@
 """Pruebas funcionales con Chromium y Playwright (sin dependencias para la app)."""
+import json
 import pathlib
 import unittest
 from playwright.sync_api import sync_playwright
@@ -21,7 +22,7 @@ class ListaComprasTest(unittest.TestCase):
     def test_buscar_filtrar_y_agregar_con_cantidad_total_y_comprado(self):
         p = self.page
         p.goto(support.HTTP_APP)
-        p.locator('#search').fill('Canarias')
+        p.locator('#search').fill('Yerba')
         self.assertGreater(p.locator('#catalog-list [data-product-id]').count(), 0)
         p.locator('#category').select_option(label='Yerba y mate')
         self.assertGreater(p.locator('#catalog-list [data-product-id]').count(), 0)
@@ -31,10 +32,10 @@ class ListaComprasTest(unittest.TestCase):
         self.assertEqual(row.locator('[data-qty]').input_value(), '1')
         row.locator('[data-qty]').fill('3')
         row.locator('[data-qty]').dispatch_event('change')
-        self.assertIn('$ 564', p.locator('#total').inner_text())
+        self.assertIn('$ 630', p.locator('#total').inner_text())
         row.locator('[data-bought]').check()
         self.assertIn('Comprado', row.inner_text())
-        p.wait_for_function("JSON.parse(localStorage.getItem('la-lista-v1') || '{}')['yerba-canarias-1-kg']?.bought === true")
+        p.wait_for_function("JSON.parse(localStorage.getItem('la-lista-v1') || '{}')['yerba']?.bought === true")
         p.reload()
         self.assertEqual(p.locator('#shopping-list [data-product-id]').first.locator('[data-qty]').input_value(), '3')
         self.assertTrue(p.locator('#shopping-list [data-product-id]').first.locator('[data-bought]').is_checked())
@@ -42,7 +43,7 @@ class ListaComprasTest(unittest.TestCase):
     def test_cambiar_foto_y_persistir_tras_recarga(self):
         p = self.page
         p.goto(support.HTTP_APP)
-        p.locator('[data-add="yerba-canarias-1-kg"]').click()
+        p.locator('[data-add="yerba"]').click()
         p.locator('#shopping-list [data-photo]').set_input_files({
             'name': 'foto-propia.png',
             'mimeType': 'image/png',
@@ -54,22 +55,70 @@ class ListaComprasTest(unittest.TestCase):
         p.reload()
         self.assertEqual(p.locator('#shopping-list .item-photo').get_attribute('src'), image)
 
-    def test_catalogo_local_tiene_33_fotos_que_cargan(self):
+    def test_catalogo_local_tiene_los_91_genericos_y_ninguna_tarjeta_sin_dibujo(self):
+        """El catálogo genérico (91 productos, una entrada por cosa que se compra).
+
+        Reemplaza al test de las 33 fotos de marca: los productos nuevos todavía
+        no tienen imagen, así que lo que se exige ya no es que la foto cargue,
+        sino que NINGUNA tarjeta quede como hueco o imagen rota.
+        """
         p = self.page
-        self.assertEqual(p.locator('#catalog-list [data-product-id]').count(), 33)
-        self.assertEqual(p.locator('#catalog-count').inner_text(), '33 productos')
-        self.assertTrue(p.locator('.product-photo img').first.evaluate('img => img.complete && img.naturalWidth > 0'))
+        self.assertEqual(p.locator('#catalog-list [data-product-id]').count(), 91)
+        self.assertEqual(p.locator('#catalog-count').inner_text(), '91 productos')
+        # La copia embebida de file:// y productos.json describen lo mismo.
+        catalogo = json.loads((pathlib.Path(__file__).resolve().parents[1] / 'productos.json').read_text())
+        self.assertEqual(
+            sorted(x['id'] for x in catalogo),
+            sorted(p.evaluate("[...document.querySelectorAll('#catalog-list [data-product-id]')].map(n => n.dataset.productId)")),
+        )
+        estado = p.evaluate("""() => {
+            const cajas = [...document.querySelectorAll('.product-photo')];
+            let rotas = 0, huecos = 0, conDibujo = 0;
+            for (const caja of cajas) {
+                const img = caja.querySelector('img');
+                const icono = caja.querySelector('.photo-icon svg');
+                const visible = img && getComputedStyle(img).display !== 'none';
+                const cargada = img && img.complete && img.naturalWidth > 0;
+                if (img && img.complete && !cargada && visible) rotas++;
+                const iconoVisible = icono && icono.getBoundingClientRect().width > 0;
+                if (iconoVisible) conDibujo++;
+                if (!(cargada && visible) && !iconoVisible) huecos++;
+            }
+            return {total: cajas.length, rotas, huecos, conDibujo};
+        }""")
+        self.assertEqual(estado['total'], 91)
+        self.assertEqual(estado['rotas'], 0, 'ninguna imagen rota a la vista')
+        self.assertEqual(estado['huecos'], 0, 'ninguna tarjeta sin foto ni ícono')
+        self.assertEqual(estado['conDibujo'], 91, 'cada tarjeta sin foto muestra el ícono de su categoría')
+
+    def test_cada_categoria_tiene_su_propio_icono(self):
+        p = self.page
+        dibujos = p.evaluate("""() => {
+            const porCategoria = {};
+            for (const card of document.querySelectorAll('#catalog-list [data-product-id]')) {
+                const cat = card.querySelector('.product-category').textContent;
+                const path = card.querySelector('.photo-icon svg').innerHTML;
+                (porCategoria[cat] ||= new Set()).add(path);
+            }
+            return Object.fromEntries(Object.entries(porCategoria).map(([k, v]) => [k, [...v]]));
+        }""")
+        self.assertEqual(len(dibujos), 8, 'las ocho categorías del catálogo')
+        for categoria, formas in dibujos.items():
+            with self.subTest(categoria=categoria):
+                self.assertEqual(len(formas), 1, 'un solo dibujo por categoría')
+        todos = [formas[0] for formas in dibujos.values()]
+        self.assertEqual(len(set(todos)), 8, 'ocho dibujos distintos, uno por categoría')
 
     def test_boton_agregar_es_clickeable_en_escritorio_ancho(self):
         p = self.page
         p.set_viewport_size({'width': 1440, 'height': 940})
-        p.locator('[data-add="yerba-canarias-1-kg"]').click(timeout=3000)
+        p.locator('[data-add="yerba"]').click(timeout=3000)
         self.assertEqual(p.locator('#list-count').inner_text(), '1 ítem')
 
     def test_subir_foto_tiene_foco_visible_en_teclado(self):
         p = self.page
         p.goto(support.HTTP_APP)
-        p.locator('[data-add="yerba-canarias-1-kg"]').click()
+        p.locator('[data-add="yerba"]').click()
         p.locator('[data-qty]').focus()
         p.keyboard.press('Tab')
         self.assertEqual(p.evaluate('document.activeElement.className'), 'photo-btn')

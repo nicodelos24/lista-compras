@@ -18,14 +18,14 @@ class MobileReviewTest(unittest.TestCase):
     def test_movimiento_reducido_omite_animacion_de_agregar(self):
         p = self.page
         p.emulate_media(reduced_motion='reduce')
-        p.evaluate("() => { window.__animations = 0; document.querySelector('[data-add=\"yerba-canarias-1-kg\"]').animate = function(){ window.__animations++ }; }")
+        p.evaluate("() => { window.__animations = 0; document.querySelector('[data-add=\"yerba\"]').animate = function(){ window.__animations++ }; }")
         self.assertEqual(p.evaluate('window.__animations'), 0)
-        p.locator('[data-add="yerba-canarias-1-kg"]').evaluate('el => el.click()')
+        p.locator('[data-add="yerba"]').evaluate('el => el.click()')
         self.assertEqual(p.evaluate('window.__animations'), 0)
 
     def test_rotulos_del_resumen_tienen_lectura_comoda(self):
         p = self.page
-        p.locator('[data-add="yerba-canarias-1-kg"]').click()
+        p.locator('[data-add="yerba"]').click()
         size = p.locator('.summary-bottom').evaluate('el => parseFloat(getComputedStyle(el).fontSize)')
         self.assertGreaterEqual(size, 12)
 
@@ -33,7 +33,7 @@ class MobileReviewTest(unittest.TestCase):
         p = self.page
         p.goto(base.support.HTTP_APP)
         p.set_viewport_size({'width': 360, 'height': 800})
-        p.locator('[data-add="yerba-canarias-1-kg"]').click()
+        p.locator('[data-add="yerba"]').click()
         row = p.locator('#shopping-list [data-product-id]').first
         row.locator('[data-qty]').fill('3')
         row.locator('[data-qty]').dispatch_event('change')
@@ -60,14 +60,14 @@ class MobileReviewTest(unittest.TestCase):
         self.assertTrue(p.locator('.summary').is_hidden())
         p.get_by_role('button', name='Explorar productos').click()
         self.assertEqual(p.evaluate('document.activeElement.id'), 'search')
-        p.locator('[data-add="yerba-canarias-1-kg"]').click()
+        p.locator('[data-add="yerba"]').click()
         self.assertTrue(p.locator('.summary').is_visible())
 
     def test_lista_con_producto_tiene_salto_de_teclado_antes_del_catalogo(self):
         p = self.page
         p.goto(base.support.HTTP_APP)
         p.set_viewport_size({'width': 360, 'height': 800})
-        p.locator('[data-add="yerba-canarias-1-kg"]').click()
+        p.locator('[data-add="yerba"]').click()
         p.reload()
         p.keyboard.press('Tab')
         self.assertEqual(p.evaluate('document.activeElement.id'), 'skip-list')
@@ -77,7 +77,7 @@ class MobileReviewTest(unittest.TestCase):
     def test_objetivos_tactiles_miden_al_menos_44(self):
         p = self.page
         p.set_viewport_size({'width': 360, 'height': 800})
-        p.locator('[data-add="yerba-canarias-1-kg"]').click()
+        p.locator('[data-add="yerba"]').click()
         p.wait_for_function("document.querySelector('.add-btn').getAnimations().length === 0")
         for selector in ('.add-btn', '.check-wrap', '.remove-btn', '.photo-btn'):
             with self.subTest(selector=selector):
