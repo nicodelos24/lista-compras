@@ -136,8 +136,8 @@ class ImagenesEnPantallaTest(unittest.TestCase):
         }""")
 
     def test_las_91_tarjetas_muestran_su_ilustracion(self):
-        self.page.wait_for_function(
-            "[...document.querySelectorAll('.product-photo img')].every(i => i.complete)")
+        import tests.support as support
+        support.pasar_catalogo(self.page)
         e = self.estado()
         self.assertEqual(e['total'], 91)
         self.assertEqual(e['cargadas'], 91, 'las 91 ilustraciones tienen que cargar')

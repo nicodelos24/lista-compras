@@ -72,8 +72,8 @@ class ListaComprasTest(unittest.TestCase):
             sorted(x['id'] for x in catalogo),
             sorted(p.evaluate("[...document.querySelectorAll('#catalog-list [data-product-id]')].map(n => n.dataset.productId)")),
         )
-        p.wait_for_function(
-            "[...document.querySelectorAll('.product-photo img')].every(i => i.complete)")
+        p.goto(support.HTTP_APP)
+        support.pasar_catalogo(p)
         estado = p.evaluate("""() => {
             const cajas = [...document.querySelectorAll('.product-photo')];
             let rotas = 0, huecos = 0, conDibujo = 0, conFoto = 0;
