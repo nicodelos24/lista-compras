@@ -141,6 +141,10 @@ class ListaComprasTest(unittest.TestCase):
         p.keyboard.press('Tab')
         self.assertEqual(p.evaluate('document.activeElement.id'), 'category')
         p.keyboard.press('Tab')
+        # El interruptor Fotos/Dibujos vive con los otros controles, así que por
+        # teclado se llega a él antes que a los 91 productos.
+        self.assertEqual(p.evaluate('document.activeElement.id'), 'toggle-imagenes')
+        p.keyboard.press('Tab')
         self.assertTrue(p.evaluate("document.activeElement.hasAttribute('data-add')"))
 
 

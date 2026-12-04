@@ -69,6 +69,9 @@ class MobileReviewTest(unittest.TestCase):
         p.set_viewport_size({'width': 360, 'height': 800})
         p.locator('[data-add="yerba"]').click()
         p.reload()
+        # El salto aparece recién cuando la lista se pintó: esperarlo es parte
+        # de lo que se prueba, no un parche de tiempos.
+        p.wait_for_selector('#skip-list:not([hidden])', timeout=30000)
         p.keyboard.press('Tab')
         self.assertEqual(p.evaluate('document.activeElement.id'), 'skip-list')
         p.keyboard.press('Enter')

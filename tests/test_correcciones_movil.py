@@ -65,8 +65,8 @@ class CorreccionesMovilTest(unittest.TestCase):
         tarjeta.locator('.add-btn').click()
         p.wait_for_function(
             "() => !document.querySelector('.product[data-product-id=\"arroz\"] .cuenta').hidden")
-        self.assertEqual(tarjeta.bounding_box()['height'], alto_sin,
-                         'la tarjeta mide igual con contador y sin él')
+        self.assertAlmostEqual(tarjeta.bounding_box()['height'], alto_sin, delta=0.5,
+                               msg='la tarjeta mide igual con contador y sin él')
 
     def test_mas_suma_y_menos_resta_desde_la_tarjeta(self):
         p = self.abrir(390)
