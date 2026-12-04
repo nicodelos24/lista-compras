@@ -126,7 +126,7 @@ class ListaComprasTest(unittest.TestCase):
         p.locator('[data-add="yerba"]').click()
         p.locator('[data-qty]').focus()
         p.keyboard.press('Tab')
-        self.assertEqual(p.evaluate('document.activeElement.className'), 'photo-btn')
+        self.assertIn('photo-btn', p.evaluate('document.activeElement.className'))
         self.assertEqual(p.locator('.photo-btn').evaluate('el => getComputedStyle(el).outlineStyle'), 'solid')
         with p.expect_file_chooser() as chooser:
             p.keyboard.press('Enter')
@@ -140,6 +140,10 @@ class ListaComprasTest(unittest.TestCase):
         self.assertEqual(p.evaluate('document.activeElement.id'), 'search')
         p.keyboard.press('Tab')
         self.assertEqual(p.evaluate('document.activeElement.id'), 'category')
+        p.keyboard.press('Tab')
+        # El interruptor Fotos/Dibujos vive con los otros controles, así que por
+        # teclado se llega a él antes que a los 91 productos.
+        self.assertEqual(p.evaluate('document.activeElement.id'), 'toggle-imagenes')
         p.keyboard.press('Tab')
         self.assertTrue(p.evaluate("document.activeElement.hasAttribute('data-add')"))
 

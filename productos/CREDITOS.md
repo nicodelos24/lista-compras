@@ -1,5 +1,10 @@
 # Las imágenes del catálogo
 
+> **Ojo:** desde que la app muestra fotos, en `productos/` conviven dos cosas
+> distintas. Este archivo habla de los **91 SVG propios**. Las **91 fotos
+> `.jpg`** son material de terceros y tienen su propia ficha, con la salvedad
+> de licencia que hay que leer antes de monetizar: **[`FOTOS.md`](FOTOS.md)**.
+
 ## Qué son
 
 Las 91 imágenes de `productos/` son **ilustraciones SVG propias del proyecto**.

@@ -39,11 +39,17 @@ class CatalogoDatosTest(unittest.TestCase):
         self.assertTrue(all(p['archivo_imagen'] == f"productos/{p['id']}.svg"
                             for p in CATALOGO))
 
-    def test_no_quedan_fotos_de_marca_sueltas(self):
-        """El catálogo es genérico: una foto de envase con logo no pinta nada acá."""
-        self.assertEqual(sorted(x.name for x in (RAIZ / 'productos').glob('*.jpg')), [])
+    def test_cada_foto_corresponde_a_un_producto_del_catalogo(self):
+        """Antes acá no podía haber ni una foto. Nico pidió fotos reales para
+        reconocer el producto de un vistazo, así que ahora conviven: lo que no
+        puede haber es una foto suelta que no sea de ningún producto, ni un
+        producto sin su dibujo de respaldo."""
+        ids = {p['id'] for p in CATALOGO}
+        sueltas = sorted(x.name for x in (RAIZ / 'productos').glob('*.jpg')
+                         if x.stem not in ids)
+        self.assertEqual(sueltas, [], 'fotos que no son de ningún producto')
         svgs = sorted(x.stem for x in (RAIZ / 'productos').glob('*.svg'))
-        self.assertEqual(svgs, sorted(p['id'] for p in CATALOGO),
+        self.assertEqual(svgs, sorted(ids),
                          'sobran o faltan SVG respecto del catálogo')
 
     def test_cada_producto_tiene_texto_alternativo_util(self):
@@ -153,10 +159,15 @@ class ImagenesEnPantallaTest(unittest.TestCase):
         self.assertEqual(len(set(alts)), 91, 'un texto alternativo distinto por producto')
 
     def test_una_imagen_rota_no_deja_la_tarjeta_deteriorada(self):
-        """La prueba que importa: romper una a propósito y mirar qué queda."""
+        """La prueba que importa: romper una a propósito y mirar qué queda.
+
+        Desde que hay fotos, la caída tiene dos escalones (foto → dibujo →
+        ícono). Acá se mira el último: se saca el respaldo para que la imagen
+        no tenga a dónde caer."""
         p = self.page
         p.evaluate("""() => {
             const img = document.querySelector('[data-product-id="arroz"] img');
+            img.removeAttribute('data-respaldo');
             img.src = 'productos/no-existe-a-proposito.svg';
         }""")
         p.wait_for_function(

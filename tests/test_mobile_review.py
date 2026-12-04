@@ -69,15 +69,19 @@ class MobileReviewTest(unittest.TestCase):
         p.set_viewport_size({'width': 360, 'height': 800})
         p.locator('[data-add="yerba"]').click()
         p.reload()
+        # El salto aparece recién cuando la lista se pintó: esperarlo es parte
+        # de lo que se prueba, no un parche de tiempos.
+        p.wait_for_selector('#skip-list:not([hidden])', timeout=30000)
         p.keyboard.press('Tab')
         self.assertEqual(p.evaluate('document.activeElement.id'), 'skip-list')
         p.keyboard.press('Enter')
         self.assertTrue(p.evaluate("document.activeElement.hasAttribute('data-bought')"))
 
     def test_objetivos_tactiles_miden_al_menos_44(self):
-        """El objetivo táctil incluye el área del ::before si la tiene: el + del
-        catálogo móvil se ve chico (30 px, para no tapar la ilustración) pero su
-        zona de toque son los 44 px expandidos por el ::before."""
+        """El objetivo táctil incluye el área del ::before si la tiene: varios
+        controles se ven chicos (para no tapar la ilustración ni estirar la fila)
+        pero su zona de toque son 44 px. En móvil la miniatura es el botón de
+        foto, así que se mide ésa y no el ícono de cámara, que está oculto."""
         p = self.page
         p.set_viewport_size({'width': 360, 'height': 800})
         p.locator('[data-add="yerba"]').click()
@@ -86,13 +90,15 @@ class MobileReviewTest(unittest.TestCase):
             const objetivo = (el) => {
                 const r = el.getBoundingClientRect();
                 const cs = getComputedStyle(el, '::before');
-                if (cs.content === 'none' || cs.content === 'normal' || !cs.content) return r;
-                const inset = Math.abs(parseFloat(cs.inset) || 0);
-                return {width: r.width + 2 * inset, height: r.height + 2 * inset};
+                const usa = cs.content && cs.content !== 'none' && cs.content !== 'normal';
+                if (usa && cs.width !== 'auto') return {width: parseFloat(cs.width),
+                                                        height: parseFloat(cs.height)};
+                return {width: r.width, height: r.height};
             };
-            const fuera = (sel) => objetivo(document.querySelector(sel));
-            return Object.fromEntries(['.add-btn', '.check-wrap', '.remove-btn', '.photo-btn']
-                .map(sel => [sel, fuera(sel)]));
+            const visible = (sel) => [...document.querySelectorAll(sel)]
+                .find(n => getComputedStyle(n).display !== 'none' && n.getClientRects().length);
+            return Object.fromEntries(['.add-btn', '.check-wrap', '.remove-btn', '.item-photo-box']
+                .map(sel => [sel, objetivo(visible(sel))]));
         }""")
         for selector, box in objetivos.items():
             with self.subTest(selector=selector):
