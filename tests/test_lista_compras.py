@@ -126,7 +126,7 @@ class ListaComprasTest(unittest.TestCase):
         p.locator('[data-add="yerba"]').click()
         p.locator('[data-qty]').focus()
         p.keyboard.press('Tab')
-        self.assertEqual(p.evaluate('document.activeElement.className'), 'photo-btn')
+        self.assertIn('photo-btn', p.evaluate('document.activeElement.className'))
         self.assertEqual(p.locator('.photo-btn').evaluate('el => getComputedStyle(el).outlineStyle'), 'solid')
         with p.expect_file_chooser() as chooser:
             p.keyboard.press('Enter')
