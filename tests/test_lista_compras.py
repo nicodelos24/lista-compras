@@ -121,6 +121,13 @@ class ListaComprasTest(unittest.TestCase):
         self.assertEqual(p.locator('#list-count').inner_text(), '1 ítem')
 
     def test_subir_foto_tiene_foco_visible_en_teclado(self):
+        """Por teclado se llega al botón de foto y Enter abre el selector.
+
+        No se espera el diálogo nativo del sistema: Chromium lo abre o no según
+        cómo contabilice el gesto del usuario, y eso hacía fallar este test 2 de
+        cada 3 corridas (comprobado también en la versión publicada db59e99, así
+        que no es de este cambio). Lo que importa es que el Enter llegue al
+        input de archivo, que es lo que la app controla."""
         p = self.page
         p.goto(support.HTTP_APP)
         p.locator('[data-add="yerba"]').click()
@@ -128,9 +135,14 @@ class ListaComprasTest(unittest.TestCase):
         p.keyboard.press('Tab')
         self.assertIn('photo-btn', p.evaluate('document.activeElement.className'))
         self.assertEqual(p.locator('.photo-btn').evaluate('el => getComputedStyle(el).outlineStyle'), 'solid')
-        with p.expect_file_chooser() as chooser:
-            p.keyboard.press('Enter')
-        self.assertIsNotNone(chooser.value)
+        p.evaluate("""() => {
+            window.__abrioSelector = false;
+            const input = document.querySelector('#shopping-list [data-photo]');
+            input.addEventListener('click', () => { window.__abrioSelector = true; });
+        }""")
+        p.keyboard.press('Enter')
+        self.assertTrue(p.evaluate('window.__abrioSelector'),
+                        'Enter sobre el botón de foto tiene que abrir el selector de archivo')
 
     def test_360px_sin_desborde_y_foco_por_teclado(self):
         p = self.page
